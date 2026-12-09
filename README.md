@@ -127,16 +127,17 @@ Run the integration tests with `python -m unittest discover -s tests -v`.
 
 Configure a stable, secret `FLASK_SECRET_KEY` and a strong `ADMIN_PASSWORD` for deployment. Set `FLASK_DEBUG=0`; use a production WSGI server and HTTPS.
 
-## Netlify and Render deployment
+## Share a live preview from VS Code
 
-The application stays on its existing Flask/SQLite stack. Netlify serves as the Git-connected public entry point and proxies all requests to the persistent Python service on Render. The database and private repair uploads are mounted on Render's persistent disk; do not remove that disk or switch this service to an ephemeral/free instance.
+The complete project is available at https://github.com/aadeshbhamare/Nisargdada.
 
-The included `render.yaml` defines a Singapore web service with a 1 GB persistent disk. Its current minimum compute and disk pricing is approximately **US$7.25/month** (US$7/month compute plus US$0.25/GB/month disk); provider prices and usage charges can change. The Netlify plan and any usage charges are separate.
+To run it locally, then share it using VS Code's **Ports** panel:
 
-1. Push this repository to `aadeshbhamare/Nisargdada` on GitHub.
-2. In Render, create a Blueprint from that GitHub repository and review the service and disk costs before confirming. Enter a unique `ADMIN_PASSWORD` of at least 12 characters when prompted. Keep the generated `FLASK_SECRET_KEY` private.
-3. In Netlify, import the same GitHub repository as a new site and use the site name `technomax-nisargdada`, which matches `SITE_URL` in `render.yaml`. The `netlify.toml` rewrite proxies every page and form/API request to `https://technomax-nisargdada-api.onrender.com`; deploy the Render service before publishing the Netlify site.
-4. Confirm Render's assigned service URL matches the proxy destination in `netlify.toml`. If either Netlify or Render assigns a different subdomain, update the corresponding `SITE_URL` or proxy URL and redeploy.
-5. Verify `/`, `/products`, `/services`, `/api/v1/csrf-token`, and `/admin` through the Netlify URL. Configure a custom domain and update Render's `SITE_URL` only after DNS and HTTPS are active.
+```powershell
+$env:HOST = "0.0.0.0"
+$env:PORT = "5000"
+$env:FLASK_DEBUG = "0"
+python app.py
+```
 
-The Render Blueprint does not configure SMTP or Razorpay. Quotes and service requests persist without email; order checkout remains disabled unless the Razorpay credentials and `STORE_LIVE=1` are deliberately configured. Never commit production credentials, a live database, or uploaded customer files.
+In VS Code, open **Ports**, forward port `5000`, and set its visibility to **Public** if you want other people to reach it. Share the forwarded address shown there. The link only works while this computer, VS Code's forwarding tunnel, and the Flask process stay running; it is a preview, not an always-on production host. Never expose a development admin password or production data on a public forwarded port.
