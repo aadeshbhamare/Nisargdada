@@ -1,0 +1,162 @@
+{
+  "categories": [
+    {"name": "Treatment centres", "slug": "treatment-centres"},
+    {"name": "Digital dentistry", "slug": "digital-dentistry"},
+    {"name": "Sterilisation", "slug": "sterilisation"},
+    {"name": "Small equipment", "slug": "small-equipment"},
+    {"name": "Imaging", "slug": "imaging"},
+    {"name": "Practice systems", "slug": "practice-systems"}
+  ],
+  "products": [
+    {
+      "slug": "aura-dental-chair",
+      "name": "Aura Dental Chair",
+      "brand": null,
+      "model_number": null,
+      "sku": null,
+      "category": "treatment-centres",
+      "product_type": "Treatment centre",
+      "summary": "A calm, considered treatment space built around the clinician.",
+      "description": "Sample catalog copy for a dental treatment centre. Confirm configuration, compatibility, installation needs, and availability with the product team before purchase.",
+      "price": 285000,
+      "availability": "made_to_order",
+      "purchase_mode": "both",
+      "warranty": "Warranty terms are not verified for this sample listing. Confirm with the supplier.",
+      "features": ["Sample multi-module treatment configuration", "Chairside workflow planning", "Installation requirements to be confirmed"],
+      "applications": ["Dental treatment rooms", "New practice fit-outs"],
+      "specifications": [{"label": "Configuration", "value": "Confirm final setup"}, {"label": "Installation", "value": "Assessment required"}, {"label": "Warranty", "value": "Confirm with supplier"}],
+      "accessories": ["Accessory compatibility to be confirmed"],
+      "manuals": [],
+      "faqs": [{"question": "Can this chair be configured for my room?", "answer": "Room layout, delivery configuration, and installation requirements must be reviewed with the product team."}],
+      "images": [
+        {"url": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=85", "alt": "Sample image of a contemporary dental treatment room"},
+        {"url": "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85", "alt": "Sample image of dental care in a clinical setting"}
+      ]
+    },
+    {
+      "slug": "orion-intraoral-scanner",
+      "name": "Orion Intraoral Scanner",
+      "brand": null,
+      "model_number": null,
+      "sku": null,
+      "category": "digital-dentistry",
+      "product_type": "Intraoral scanner",
+      "summary": "A digital impression workflow designed for everyday practice.",
+      "description": "Sample digital dentistry listing for practices exploring chairside scanning. Software, integrations, training, and compatibility must be confirmed before purchase.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "Warranty information has not been supplied for this sample listing.",
+      "features": ["Digital impression workflow", "Software and system compatibility to be confirmed", "Demonstration availability to be confirmed"],
+      "applications": ["Digital impressions", "Restorative workflow planning"],
+      "specifications": [{"label": "Workflow", "value": "Digital impression"}, {"label": "Compatibility", "value": "Confirm with supplier"}, {"label": "Training", "value": "Ask for availability"}],
+      "accessories": ["Computer requirements to be confirmed", "Scanner tips to be confirmed"],
+      "manuals": [],
+      "faqs": [{"question": "Will the scanner work with my current software?", "answer": "Compatibility varies by software and version. Confirm integrations before making a purchase decision."}],
+      "images": [
+        {"url": "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1400&q=85", "alt": "Sample image of a dental professional using clinical technology"},
+        {"url": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1400&q=85", "alt": "Sample image of dental equipment in a clinic"}
+      ]
+    },
+    {
+      "slug": "pulse-autoclave",
+      "name": "Pulse Tabletop Autoclave",
+      "brand": null,
+      "model_number": null,
+      "sku": null,
+      "category": "sterilisation",
+      "product_type": "Tabletop autoclave",
+      "summary": "A compact sterilisation solution for a well-organised clinic.",
+      "description": "Sample tabletop autoclave listing. Cycle programs, capacity, validation, regulatory suitability, and installation requirements should be confirmed for your location.",
+      "price": 118000,
+      "availability": "in_stock",
+      "purchase_mode": "direct",
+      "warranty": "Warranty terms are not verified for this sample listing. Confirm with the supplier.",
+      "features": ["Tabletop form factor", "Cycle programs to be confirmed", "Validation requirements to be confirmed"],
+      "applications": ["Dental instrument reprocessing", "Clinical sterilisation workflows"],
+      "specifications": [{"label": "Format", "value": "Tabletop"}, {"label": "Capacity", "value": "Confirm model"}, {"label": "Compliance", "value": "Verify local requirements"}],
+      "accessories": ["Trays and accessories to be confirmed"],
+      "manuals": [],
+      "faqs": [{"question": "Which sterilisation cycles are supported?", "answer": "Cycle details and compliance documentation depend on the exact model. Ask the supplier for current documentation."}],
+      "images": [
+        {"url": "https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1400&q=85", "alt": "Sample image of precision medical equipment"},
+        {"url": "https://images.unsplash.com/photo-1583911860205-72f8ac8ddcbe?auto=format&fit=crop&w=1400&q=85", "alt": "Sample image of clinical equipment in a clean setting"}
+      ]
+    },
+    {
+      "slug": "halo-curing-light",
+      "name": "Halo Curing Light",
+      "brand": null,
+      "model_number": null,
+      "sku": null,
+      "category": "small-equipment",
+      "product_type": "Curing light",
+      "summary": "A lightweight chairside essential with a clean, simple interface.",
+      "description": "Sample curing-light listing. Verify output, wavelength, accessories, and clinical suitability with the product team.",
+      "price": 18500,
+      "availability": "in_stock",
+      "purchase_mode": "both",
+      "warranty": "Warranty information has not been supplied for this sample listing.",
+      "features": ["Chairside format", "Output and wavelength to be confirmed", "Package contents to be confirmed"],
+      "applications": ["Restorative dentistry"],
+      "specifications": [{"label": "Use", "value": "Chairside"}, {"label": "Output", "value": "Confirm model"}, {"label": "Accessories", "value": "Confirm package"}],
+      "accessories": ["Charging base and light guide to be confirmed"],
+      "manuals": [],
+      "faqs": [{"question": "What materials is this curing light compatible with?", "answer": "Confirm wavelength and irradiance requirements against the material manufacturer’s instructions."}],
+      "images": [
+        {"url": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1400&q=85", "alt": "Sample image of a dental instrument in a bright clinical workspace"},
+        {"url": "https://images.unsplash.com/photo-1588776813677-77aaf5595b83?auto=format&fit=crop&w=1400&q=85", "alt": "Sample image of equipment in a dental clinic"}
+      ]
+    },
+    {
+      "slug": "nova-portable-x-ray",
+      "name": "Nova Portable X-ray",
+      "brand": null,
+      "model_number": null,
+      "sku": null,
+      "category": "imaging",
+      "product_type": "Portable X-ray",
+      "summary": "Flexible imaging for practices planning a more adaptable room.",
+      "description": "Sample imaging product listing. Local licensing, operator training, shielding, and regulatory requirements must be independently verified.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "Warranty information has not been supplied for this sample listing.",
+      "features": ["Portable configuration", "Use subject to local requirements", "Demonstration and training to be confirmed"],
+      "applications": ["Dental radiography planning"],
+      "specifications": [{"label": "Type", "value": "Portable imaging"}, {"label": "Compliance", "value": "Verify locally"}, {"label": "Pricing", "value": "Request a quote"}],
+      "accessories": ["Accessories and shielding requirements to be confirmed"],
+      "manuals": [],
+      "faqs": [{"question": "What approvals are needed to use portable X-ray equipment?", "answer": "Requirements vary by jurisdiction. Consult the relevant local regulator and a qualified radiation-safety professional."}],
+      "images": [
+        {"url": "https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?auto=format&fit=crop&w=1400&q=85", "alt": "Sample image of medical imaging equipment"},
+        {"url": "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1400&q=85", "alt": "Sample image of dental diagnostic equipment in use"}
+      ]
+    },
+    {
+      "slug": "aero-oil-free-compressor",
+      "name": "Aero Oil-free Compressor",
+      "brand": null,
+      "model_number": null,
+      "sku": null,
+      "category": "practice-systems",
+      "product_type": "Dental compressor",
+      "summary": "Utility planning for a growing treatment room.",
+      "description": "Sample practice-systems listing. Capacity, sound levels, installation, and servicing depend on the final configuration and room requirements.",
+      "price": 96000,
+      "availability": "made_to_order",
+      "purchase_mode": "both",
+      "warranty": "Warranty terms are not verified for this sample listing. Confirm with the supplier.",
+      "features": ["Oil-free system concept", "Room sizing assessment required", "Installation requirements to be confirmed"],
+      "applications": ["Dental practice utility planning"],
+      "specifications": [{"label": "System", "value": "Oil-free"}, {"label": "Capacity", "value": "Confirm model"}, {"label": "Installation", "value": "Assessment required"}],
+      "accessories": ["Dryer and filtration configuration to be confirmed"],
+      "manuals": [],
+      "faqs": [{"question": "How do I choose a compressor for my practice?", "answer": "Sizing depends on the equipment connected and expected simultaneous use. Request an assessment using verified product requirements."}],
+      "images": [
+        {"url": "https://images.unsplash.com/photo-1583911860205-72f8ac8ddcbe?auto=format&fit=crop&w=1400&q=85", "alt": "Sample image of modern clinical utility equipment"},
+        {"url": "https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1400&q=85", "alt": "Sample image of medical equipment in a clean setting"}
+      ]
+    }
+  ]
+}

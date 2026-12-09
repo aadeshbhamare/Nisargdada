@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}{% if page == "account" %}Customer Account{% else %}Shopping Cart{% endif %} — Technomax Corporation{% endblock %}
+{% block content %}
+<section class="utility-state">
+  <p class="eyebrow"><span class="eyebrow-line"></span> TECHNOMAX CORPORATION</p>
+  {% if page == "account" %}
+    <h1>Customer accounts<br><em>aren’t enabled yet.</em></h1>
+    <p>Customer sign-in is not currently enabled. You can still send a quotation request or ask the team about equipment.</p>
+    <div class="utility-actions"><a class="button button-dark" href="{{ url_for('request_quote') }}">Request a quote <span>↗</span></a><a class="text-link" href="{{ url_for('support') }}">Get technical support <span>→</span></a></div>
+  {% else %}
+    <h1>Your cart is<br><em>not set up yet.</em></h1>
+    <p>The published TMCorp listings are quote-led. This storefront does not reserve stock or accept online payment for these products; request current pricing and availability from the team.</p>
+    <div class="utility-actions"><a class="button button-dark" href="{{ url_for('catalog') }}">Browse equipment <span>↗</span></a><a class="text-link" href="{{ url_for('request_quote') }}">Request a quote <span>→</span></a></div>
+  {% endif %}
+</section>
+{% endblock %}

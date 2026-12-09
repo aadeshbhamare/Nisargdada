@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}{{ quote.enquiry_id }} — Quote enquiry{% endblock %}
+{% block content %}
+{% from "components.html" import status_badge %}
+<section class="admin-page admin-quote-detail-page">
+  <div class="admin-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> QUOTE ENQUIRY · {{ quote.created_at[:16] }}</p><h1>{{ quote.enquiry_id }}, <em>{{ quote.status }}.</em></h1><p>Review customer requirements, record internal notes, and maintain an enquiry history.</p></div><div class="admin-header-actions"><a class="button button-light" href="{{ url_for('admin_quotes') }}">Back to enquiries <span>↗</span></a></div></div>
+  <div class="admin-quote-detail-grid">
+    <div class="admin-quote-main">
+      <section class="admin-table-section"><div class="admin-table-title"><h2>Customer details</h2>{{ status_badge(quote.status) }}</div>
+        <dl class="admin-quote-facts"><div><dt>Full name</dt><dd>{{ quote.name }}</dd></div><div><dt>Company / clinic</dt><dd>{{ quote.organisation or "Not provided" }}</dd></div><div><dt>Email</dt><dd><a href="mailto:{{ quote.email }}">{{ quote.email }}</a></dd></div><div><dt>Phone</dt><dd>{{ quote.phone }}</dd></div><div><dt>City</dt><dd>{{ quote.city or "Not provided" }}</dd></div><div><dt>State</dt><dd>{{ quote.state or "Not provided" }}</dd></div><div><dt>Preferred contact</dt><dd>{{ quote.preferred_contact }}</dd></div></dl>
+      </section>
+      <section class="admin-table-section"><div class="admin-table-title"><h2>Product requirements</h2></div>
+        {% if items %}<div class="table-scroll"><table><thead><tr><th>Product</th><th>Model</th><th>Quantity</th></tr></thead><tbody>{% for item in items %}<tr><td>{{ item.product_name }}</td><td>{{ item.model_number or "Not specified" }}</td><td>{{ item.quantity }}</td></tr>{% endfor %}</tbody></table></div>{% else %}<p>General quote request</p>{% endif %}
+        <div class="admin-customer-message"><span class="eyebrow">CUSTOMER MESSAGE</span><p>{{ quote.message or "No additional message supplied." }}</p></div>
+      </section>
+      <section class="admin-table-section"><div class="admin-table-title"><h2>Internal notes</h2><span>Visible to admins only</span></div>
+        <form class="admin-note-form" method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><input type="hidden" name="action" value="note"><label for="quote-note">Add a note</label><textarea id="quote-note" name="note" rows="4" maxlength="4000" required placeholder="Record follow-up details for your team…"></textarea><button class="button button-dark" type="submit">Save internal note <span>↗</span></button></form>
+        <div class="admin-note-list">{% for note in notes %}<article><div><strong>{{ note.author }}</strong><time>{{ note.created_at[:16] }}</time></div><p>{{ note.note }}</p></article>{% else %}<p class="admin-quiet">No internal notes yet.</p>{% endfor %}</div>
+      </section>
+    </div>
+    <aside class="admin-quote-side">
+      <section class="admin-table-section"><div class="admin-table-title"><h2>Update status</h2></div><form class="admin-quote-status-form" method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><input type="hidden" name="action" value="status"><label>Status<select name="status">{% for status in statuses %}<option value="{{ status }}" {% if quote.status == status %}selected{% endif %}>{{ status }}</option>{% endfor %}</select></label><button class="button button-dark" type="submit">Save status <span>↗</span></button></form></section>
+      <section class="admin-table-section"><div class="admin-table-title"><h2>Enquiry history</h2></div><ol class="admin-quote-history">{% for event in history %}<li><span class="admin-history-dot"></span><div><strong>{{ event.event_type }}{% if event.to_status %}: {{ event.to_status }}{% endif %}</strong><time>{{ event.created_at[:16] }}</time><p>{{ event.details }}{% if event.from_status and event.to_status %} ({{ event.from_status }} → {{ event.to_status }}){% endif %}</p></div></li>{% endfor %}</ol></section>
+    </aside>
+  </div>
+</section>
+{% endblock %}

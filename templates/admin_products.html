@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Manage Products — Technomax Corporation{% endblock %}
+{% block content %}
+<section class="admin-page admin-products-page">
+  <div class="admin-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> CATALOG MANAGEMENT</p><h1>Products, <em>configured.</em></h1><p>Update how each published product can be purchased and how its availability is presented.</p></div><a class="button button-light" href="{{ url_for('admin_dashboard') }}">Back to dashboard <span>↗</span></a></div>
+  <p class="admin-catalog-notice">Sample product content is stored in SQLite and seeded from <code>data/sample_catalog.json</code> only when the catalog is empty. Changes below are saved to the database.</p>
+  <div class="admin-product-list">
+    {% for product in products %}
+    <article class="admin-product-card">
+      <div class="admin-product-summary"><img src="{{ product.image }}" alt="" loading="lazy" decoding="async"><div><p class="eyebrow">{{ product.category }}</p><h2>{{ product.name }}</h2><span>{{ product.sku or "SKU not supplied" }} · {{ product.model_number or "Model not supplied" }}</span></div><span class="ui-badge {% if product.is_published %}ui-badge--available{% else %}ui-badge--error{% endif %}">{% if product.is_published %}Published{% else %}Draft{% endif %}</span></div>
+      <form class="admin-product-form" method="post" action="{{ url_for('admin_products') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}"><input type="hidden" name="product_id" value="{{ product.id }}">
+        <label>Brand<input name="brand" maxlength="120" value="{{ product.brand or '' }}" placeholder="Brand name (verify before publishing)"></label>
+        <label>Model number<input name="model_number" maxlength="80" value="{{ product.model_number or '' }}" placeholder="Model number"></label>
+        <label>SKU<input name="sku" maxlength="80" value="{{ product.sku or '' }}" placeholder="SKU"></label>
+        <label>Price (INR)<input name="price" type="number" min="0" step="1" value="{{ product.price if product.price is not none else '' }}" placeholder="Blank for quote-only"></label>
+        <label>Purchase option<select name="purchase_mode">{% for value, label in purchase_modes.items() %}<option value="{{ value }}" {% if product.purchase_mode == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+        <label>Availability<select name="availability">{% for value, label in availability_options.items() %}<option value="{{ value }}" {% if product.availability == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+        <label>Publication<select name="is_published"><option value="1" {% if product.is_published %}selected{% endif %}>Published</option><option value="0" {% if not product.is_published %}selected{% endif %}>Draft</option></select></label>
+        <button class="button button-dark" type="submit">Save product settings <span>↗</span></button>
+      </form>
+    </article>
+    {% else %}<div class="admin-empty"><p>No products in the catalog.</p><span>Check the seed data or add products through the catalog workflow.</span></div>{% endfor %}
+  </div>
+</section>
+{% endblock %}

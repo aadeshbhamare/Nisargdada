@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Contact Technomax Corporation — Pune{% endblock %}
+{% block content %}
+{% from "components.html" import breadcrumb with context %}
+{{ breadcrumb([("Home", url_for("home")), ("Contact", none)]) }}
+<section class="page-hero page-hero-compact contact-hero">
+  <p class="eyebrow"><span class="eyebrow-line"></span> TECHNOMAX CORPORATION · PUNE</p>
+  <h1>Contact the<br><em>Technomax team.</em></h1>
+  <p>Get in touch about products, current quotations, installation, RVG repair, or technical support. Enquiry and service requests are recorded for follow-up.</p>
+</section>
+<section class="contact-options section-pad">
+  <div class="section-heading">
+    <div><p class="eyebrow">HOW CAN WE HELP?</p><h2>Start with the<br>right conversation.</h2></div>
+    <p class="section-heading-note">Technomax Corporation is based in Bibwewadi, Pune, Maharashtra.</p>
+  </div>
+  <div class="contact-path-grid">
+    <a class="contact-path-card" href="{{ url_for('request_quote') }}">
+      <span class="contact-path-number">01 / PRODUCTS</span>
+      <span class="contact-path-icon" aria-hidden="true">↗</span>
+      <h3>Equipment &amp; quotations</h3>
+      <p>Ask about products, configuration, pricing, or a new treatment space.</p>
+      <span class="contact-path-link">Start a quote enquiry <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="contact-path-card" href="{{ url_for('service_page', service_type='technical-support') }}">
+      <span class="contact-path-number">02 / TECHNICAL</span>
+      <span class="contact-path-icon" aria-hidden="true">⌁</span>
+      <h3>Technical support</h3>
+      <p>Describe an equipment issue and provide the product and contact details.</p>
+      <span class="contact-path-link">Request support <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="contact-path-card" href="{{ url_for('services') }}">
+      <span class="contact-path-number">03 / SERVICES</span>
+      <span class="contact-path-icon" aria-hidden="true">✳</span>
+      <h3>Installation &amp; repair</h3>
+      <p>Explore service request paths for installation, maintenance, repair, and training.</p>
+      <span class="contact-path-link">Explore services <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+  <div class="contact-detail-card">
+    <div><p class="eyebrow">DIRECT CONTACT</p><h2>{{ company.contact_person }}</h2></div>
+    <div class="tmcorp-contact-details"><p>{{ public_settings.get('contact_address', company.address) }}</p><a href="tel:{{ public_settings.get('contact_phone', company.phone)|replace(' ', '') }}">{{ public_settings.get('contact_phone', company.phone) }} <span aria-hidden="true">↗</span></a><p>GSTIN {{ company.gst_number }}</p></div>
+    {% if public_settings.get('contact_email') %}
+      <a href="mailto:{{ public_settings.get('contact_email') }}">{{ public_settings.get('contact_email') }} <span aria-hidden="true">↗</span></a>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

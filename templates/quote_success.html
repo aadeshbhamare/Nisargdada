@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Enquiry Received — Technomax Corporation{% endblock %}
+{% block content %}
+<section class="quote-success-page">
+  <div class="quote-success-card">
+    <span class="quote-success-icon" aria-hidden="true">✓</span>
+    <p class="eyebrow">ENQUIRY RECEIVED</p>
+    <h1>Enquiry received. <em>Thank you.</em></h1>
+    <p>Your quote enquiry has been saved. Keep this reference for any follow-up:</p>
+    <strong class="quote-reference">{{ enquiry_id }}</strong>
+    {% if email_status == "sent" %}<p>A confirmation email was sent to the address you provided.</p>{% elif email_status == "failed" %}<p>We could not deliver an email confirmation, but your enquiry is saved. Please keep the reference above.</p>{% else %}<p>Email confirmation is not enabled for this installation; the on-screen enquiry reference is your receipt.</p>{% endif %}
+    <p>Our team can follow up using your preferred contact method. This confirmation does not constitute a quotation or confirm product availability.</p>
+    <div class="quote-success-actions"><a class="button button-dark" href="{{ url_for('catalog') }}">Continue browsing <span>↗</span></a><a class="text-link" href="{{ url_for('home') }}">Return to homepage <span>→</span></a></div>
+  </div>
+</section>
+{% endblock %}

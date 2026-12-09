@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Manage Coupons — Technomax Corporation{% endblock %}
+{% block content %}
+<section class="admin-page">
+  <div class="admin-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> STORE SETTINGS</p><h1>Coupons, <em>configured.</em></h1><p>Create or update discount codes used by checkout.</p></div><a class="button button-light" href="{{ url_for('admin_dashboard') }}">Back to dashboard <span>↗</span></a></div>
+  <form class="form-card coupon-admin-form" method="post" action="{{ url_for('admin_coupons') }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <div class="form-card-heading"><span>COUPON DETAILS</span></div>
+    <div class="field-grid">
+      <label>Code *<input name="code" maxlength="40" pattern="[A-Za-z0-9][A-Za-z0-9_-]{1,39}" required placeholder="WELCOME10"></label>
+      <label>Discount type *<select name="discount_type" required><option value="percent">Percent</option><option value="fixed">Fixed amount (INR)</option></select></label>
+      <label>Discount value *<input type="number" name="discount_value" min="1" step="1" required></label>
+      <label>Minimum subtotal (INR)<input type="number" name="minimum_subtotal" min="0" value="0" step="1"></label>
+      <label>Maximum uses<input type="number" name="max_uses" min="1" step="1" placeholder="Unlimited"></label>
+      <label>Status<select name="is_active"><option value="1">Active</option><option value="0">Inactive</option></select></label>
+    </div>
+    <p class="privacy-note">Percent discounts cannot exceed 100%. Saving an existing code updates its settings and preserves its redemption count.</p>
+    <button class="button button-dark" type="submit">Save coupon <span>↗</span></button>
+  </form>
+  <section class="admin-table-section"><div class="admin-table-title"><h2>Configured coupons</h2><span>{{ coupons|length }} codes</span></div>
+    {% if coupons %}<div class="table-scroll"><table><thead><tr><th>Code</th><th>Discount</th><th>Minimum</th><th>Uses</th><th>Status</th></tr></thead><tbody>
+      {% for coupon in coupons %}<tr><td>{{ coupon.code }}</td><td>{% if coupon.discount_type == 'percent' %}{{ coupon.discount_value }}%{% else %}{{ coupon.discount_value|inr }}{% endif %}</td><td>{{ coupon.minimum_subtotal|inr }}</td><td>{{ coupon.uses_count }}{% if coupon.max_uses %} / {{ coupon.max_uses }}{% else %} / ∞{% endif %}</td><td>{% if coupon.is_active %}Active{% else %}Inactive{% endif %}</td></tr>{% endfor %}
+    </tbody></table></div>{% else %}<div class="admin-empty"><p>No coupons configured.</p><span>Create a code above to make it available in the cart.</span></div>{% endif %}
+  </section>
+</section>
+{% endblock %}

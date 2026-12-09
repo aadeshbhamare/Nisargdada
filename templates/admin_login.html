@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block title %}Admin Sign In — Technomax Corporation{% endblock %}
+{% block content %}
+<section class="admin-login"><p class="eyebrow"><span class="eyebrow-line"></span> TEAM ACCESS</p><h1>Admin <em>sign in.</em></h1><p>Use an active administrator account for this installation.</p><form class="form-card" method="post" action="{{ url_for('admin_login') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><label>Username<input name="username" value="{{ admin_username }}" maxlength="80" autocomplete="username" required></label><label>Admin password<input type="password" name="password" required autocomplete="current-password"></label><button class="button button-dark" type="submit">Sign in <span>↗</span></button></form></section>
+{% endblock %}

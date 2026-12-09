@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Order {{ order.order_number }} — Admin{% endblock %}
+{% block content %}
+<section class="admin-page">
+  <div class="admin-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> ORDER MANAGEMENT</p><h1>{{ order.order_number }}.</h1><p>Placed {{ order.created_at[:16] }} · payment: {{ order.payment_status|replace('_',' ')|title }}</p></div><a class="button button-light" href="{{ url_for('admin_dashboard') }}">Back to dashboard <span>↗</span></a></div>
+  <section class="admin-order-grid">
+    <article class="admin-table-section"><h2>Customer</h2><p><strong>{{ order.name }}</strong><br>{{ order.email }}<br>{{ order.phone }}</p></article>
+    <article class="admin-table-section"><h2>Payment &amp; totals</h2><dl class="admin-order-facts"><div><dt>Payment status</dt><dd>{{ order.payment_status|replace('_',' ')|title }}</dd></div><div><dt>Provider</dt><dd>{{ order.payment_provider or "Legacy record" }}</dd></div><div><dt>Gateway order</dt><dd>{{ order.gateway_order_id or "—" }}</dd></div><div><dt>Gateway payment</dt><dd>{{ order.gateway_payment_id or "—" }}</dd></div><div><dt>Subtotal</dt><dd>{{ order.subtotal|inr }}</dd></div><div><dt>Shipping</dt><dd>{{ order.shipping_amount|inr }}</dd></div><div><dt>Tax</dt><dd>{{ order.tax_amount|inr }}</dd></div><div><dt>Discount{% if order.coupon_code %} · {{ order.coupon_code }}{% endif %}</dt><dd>−{{ order.discount_amount|inr }}</dd></div><div><dt>Total · {{ order.currency }}</dt><dd>{{ order.total_amount|inr }}</dd></div></dl></article>
+    <article class="admin-table-section"><h2>Billing address</h2><p>{{ order.billing_name or order.name }}<br>{{ order.billing_address or order.address }}<br>{{ order.billing_city }} {{ order.billing_state }} {{ order.billing_postal_code }}<br>{{ order.billing_country }}</p></article>
+    <article class="admin-table-section"><h2>Shipping address</h2><p>{{ order.shipping_name or order.name }}<br>{{ order.shipping_address or order.address }}<br>{{ order.shipping_city }} {{ order.shipping_state }} {{ order.shipping_postal_code }}<br>{{ order.shipping_country }}</p></article>
+  </section>
+  <section class="admin-table-section"><div class="admin-table-title"><h2>Items</h2><span>{{ order.product }} · {{ order.quantity }} units</span></div>
+    {% if items %}<div class="table-scroll"><table><thead><tr><th>Product</th><th>Model</th><th>SKU</th><th>Qty</th><th>Unit price</th><th>Line total</th></tr></thead><tbody>{% for item in items %}<tr><td>{{ item.product_name }}</td><td>{{ item.model_number or "—" }}</td><td>{{ item.sku or "—" }}</td><td>{{ item.quantity }}</td><td>{{ item.unit_price|inr }}</td><td>{{ item.line_total|inr }}</td></tr>{% endfor %}</tbody></table></div>{% else %}<div class="admin-empty"><p>Legacy order record</p><span>Item detail was not captured in the original enquiry workflow.</span></div>{% endif %}
+  </section>
+  <form class="form-card admin-order-status" method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><label>Fulfilment status<select name="status">{% for status in order_statuses %}<option {% if status == order.status %}selected{% endif %} {% if status == 'Confirmed' and order.payment_status not in ['captured','not_applicable'] %}disabled{% endif %}>{{ status }}</option>{% endfor %}</select></label><button class="button button-dark" type="submit">Update status <span>↗</span></button><p class="privacy-note">Payment status is verified separately and cannot be changed from this form.</p></form>
+</section>
+{% endblock %}

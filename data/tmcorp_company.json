@@ -1,0 +1,65 @@
+{
+  "name": "Technomax Corporation",
+  "founder": "Suneet Doshi",
+  "established": "1996",
+  "location": "Pune, Maharashtra, India",
+  "address": "Shop No. 1, Prasanna Society, Bibwewadi, Pune - 411037, Maharashtra, India",
+  "phone": "08047631950",
+  "contact_person": "Suneet Doshi (Proprietor)",
+  "gst_number": "27AAZPD7114R1ZV",
+  "iec": "AAZPD7114R",
+  "legal_status": "Proprietorship",
+  "nature_of_business": "The TMCorp profile describes Technomax Corporation as a manufacturer and exporter; its factsheet also lists trader-retailer and retail business.",
+  "employee_count": "Up to 10 people",
+  "annual_turnover": "INR 40 lakh - 1.5 crore (as listed in the source factsheet)",
+  "premises": "1,200 square feet",
+  "brands": ["Diamond", "TMC", "ICON", "C VEIN", "C Infra", "C Ultra", "Technomax", "Icool", "I Switch", "Sunclock", "Instakil", "Ionex"],
+  "company_intro": "Established in Pune in 1996, Technomax Corporation manufactures, exports, and trades equipment across dental, medical, power-backup, and energy-saving categories. Its source profile names Diamond, TMC, and ICON as house brands and identifies Suneet Doshi as the proprietor.",
+  "about": [
+    "Technomax Corporation was established in 1996 in Pune, Maharashtra. The company profile describes work across vein finders, dental equipment, energy savers, medical equipment, UPS and batteries, and related products.",
+    "The source profile describes an in-house research and development function, quality checks, and after-sales support. It also lists installation, training, and on-site support; service scope and availability should be confirmed for each request.",
+    "TMCorp's factsheet describes the business as both manufacturer/exporter and trader-retailer, and records the legal status as a proprietorship."
+  ],
+  "quality": [
+    "The TMCorp quality page describes inspection of incoming materials and finished products, with checks across the procurement, installation, maintenance, and delivery stages.",
+    "The source identifies durability and reliability as quality measures and lists dedicated quality-checking and warehousing/packaging functions."
+  ],
+  "infrastructure": [
+    "The company profile describes a Pune facility with a research and development department, laboratory, manufacturing, quality-checking, warehousing, and packaging functions.",
+    "The factsheet lists an urban location, permanent building infrastructure, and premises measuring 1,200 square feet."
+  ],
+  "company_claims": [
+    {"value": "10+", "label": "patents (claim on the source profile)"},
+    {"value": "99%", "label": "solutions within two working days (claim on the source profile)"},
+    {"value": "100%", "label": "track record (claim on the source profile)"}
+  ],
+  "clientele": [
+    {"name": "Audi India (Jubilant Sportscars Pvt. Ltd.)", "quote": "ACESTM is saving our Pune facility almost 60% on our AC energy consumption."},
+    {"name": "Maharashtra State Government", "quote": "C-Ultra and C-Infra are being used for the NCD scheme."},
+    {"name": "Armed Forces Medical College", "quote": ""},
+    {"name": "Kokilaben Dhirubhai Ambani Hospital", "quote": "Cvein was bought after testing at least 15 different vein finders; best quality vein finder."},
+    {"name": "KEM Hospital Pune", "quote": "Cvein vein finder is an absolute saviour for our OT use."},
+    {"name": "Mahindra and Mahindra", "quote": "Inverter technology made by Technomax Corporation is being used by us."},
+    {"name": "Luminous", "quote": "Mr Suneet Doshi has been a consultant to Luminous Renewables."},
+    {"name": "Wockhardt Hospital", "quote": "We have been using Cvein for quite some years and have placed a repeat order with Technomax."},
+    {"name": "Sinhgad Dental College", "quote": "Technomax Corporation Pune has repaired more than five Dental RVG sensors for us and we fully recommend their service."}
+  ],
+  "reviews": [
+    {"author": "Dr Nisarg", "location": "Mumbai, Maharashtra", "product": "Dental RVG Sensor", "date": "06-February-2024", "quote": "Gendex RVG repaired for sensor issue which no one was ready to repair works wonderfully now."},
+    {"author": "IndiaMART Buyer", "location": "India", "product": "Dental RVG Sensor", "date": "06-February-2024", "quote": "Used their RVG repair service. Cost effective and timely response."},
+    {"author": "Mohit Narang", "location": "Gurgaon, Haryana", "product": "Air Purifier", "date": "27-September-2021", "quote": "Mr. Nisarg explained in a nice way about their latest product."},
+    {"author": "Amir Bassir", "location": "Iraq", "product": "Physiotherapy Equipment", "date": "31-May-2021", "quote": "Tell me with WhatsApp."}
+  ],
+  "home_faqs": [
+    {"title": "What product categories does Technomax cover?", "body": "The published catalogue includes vein finders, dental and medical equipment, oral screening equipment, RVG repair, energy savers, energy meters, timers, voltage protection, air treatment, battery cooling, and UPS products."},
+    {"title": "How do I request current pricing or product information?", "body": "The source listings use a Get Best Quote workflow. Submit a product-specific or multi-product quote request and confirm current price, availability, configuration, and delivery terms with the team."},
+    {"title": "Does Technomax repair dental RVG sensors?", "body": "The source profile lists RVG sensor repair, including cable and interface-related repair. Supported model, condition, scope, price, and turnaround must be confirmed after assessment."},
+    {"title": "Are installation, training, and on-site support available?", "body": "The company profile lists installation, training, and on-site support. Share the equipment and location so the team can confirm service scope and availability."}
+  ],
+  "resources": [
+    {"title": "Technomax Corporation, Pune — Power Backup Equipment", "type": "Corporate brochure", "url": "https://www.slideshare.net/IndiamartBrochures/tmcups"},
+    {"title": "Air Conditioner by Technomax Corporation Pune", "type": "Corporate presentation", "url": "https://www.slideshare.net/IndiaMARTSuppliers/air-conditioner-by-technomax-corporation-pune"},
+    {"title": "Technomax Corporation company video", "type": "Company video", "url": "https://www.youtube.com/watch?v=QnsCYhNb0T0"}
+  ],
+  "source_url": "https://www.tmcorp.in/"
+}

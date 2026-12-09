@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Quote List — Technomax Corporation{% endblock %}
+{% block content %}
+<section class="page-hero page-hero-compact quote-cart-hero"><p class="eyebrow"><span class="eyebrow-line"></span> YOUR REQUIREMENTS</p><h1>Your quote list.</h1><p>Collect products to include together in one B2B enquiry. This does not reserve stock or confirm pricing.</p></section>
+<section class="quote-cart-page">
+  {% if items %}
+  <div class="quote-cart-items">
+    {% for item in items %}
+    <article class="quote-cart-item{% if item.unavailable %} is-unavailable{% endif %}">
+      <div class="quote-cart-item-main"><span class="eyebrow">PRODUCT {{ "%02d"|format(loop.index) }}</span><h2>{{ item.name }}</h2>{% if item.unavailable %}<p>This product is no longer available for quote requests.</p>{% else %}<p>Model and quantity can be updated before submitting your enquiry.</p>{% endif %}</div>
+      {% if item.unavailable %}
+      <form method="post" action="{{ url_for('quote_cart') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><input type="hidden" name="slug" value="{{ item.slug }}"><input type="hidden" name="action" value="remove"><button class="cart-remove" type="submit">Remove</button></form>
+      {% else %}
+      <form class="quote-cart-update" method="post" action="{{ url_for('quote_cart') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}"><input type="hidden" name="slug" value="{{ item.slug }}"><input type="hidden" name="action" value="update">
+        <label>Model<input name="model" maxlength="80" value="{{ item.model }}" placeholder="Model, if known"></label><label>Quantity<input name="quantity" type="number" min="1" max="500" required value="{{ item.quantity }}"></label><button class="button button-light" type="submit">Update</button>
+      </form>
+      <form method="post" action="{{ url_for('quote_cart') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><input type="hidden" name="slug" value="{{ item.slug }}"><input type="hidden" name="action" value="remove"><button class="cart-remove" type="submit">Remove</button></form>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+  <div class="quote-cart-actions"><a class="button button-light" href="{{ url_for('catalog') }}">Add more products <span>↗</span></a><a class="button button-dark" href="{{ url_for('request_quote') }}">Continue to enquiry details <span>→</span></a><form method="post" action="{{ url_for('clear_quote_cart') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button class="cart-remove" type="submit">Clear quote list</button></form></div>
+  {% else %}
+  <div class="empty-state"><span aria-hidden="true">＋</span><h2>Your quote list is ready.</h2><p>Add quote-eligible products from the catalogue, or start a general enquiry.</p><div class="quote-cart-actions"><a class="button button-dark" href="{{ url_for('catalog') }}">Explore products <span>↗</span></a><a class="text-link" href="{{ url_for('request_quote') }}">Start a general request <span>→</span></a></div></div>
+  {% endif %}
+</section>
+{% endblock %}

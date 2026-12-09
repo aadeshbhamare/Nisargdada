@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}{{ service.label }} — Technomax Corporation{% endblock %}
+{% block content %}
+<nav class="service-breadcrumb" aria-label="Breadcrumb"><a href="{{ url_for('home') }}">Home</a><span aria-hidden="true">/</span><a href="{{ url_for('services') }}">Services &amp; support</a><span aria-hidden="true">/</span><span>{{ service.label }}</span></nav>
+<section class="service-detail-hero">
+  <div class="service-detail-copy"><p class="eyebrow"><span class="eyebrow-line"></span> {{ service.eyebrow }}</p><h1>{{ service.title }}<br><em>{{ service.emphasis }}</em></h1><p>{{ service.description }}</p><a class="button button-dark" href="#service-request">Start a service request <span>↓</span></a><span class="service-disclaimer">Requests are reviewed individually. Coverage, price, and timing must be confirmed.</span></div>
+  <div class="service-detail-visual"><img src="{{ service.image }}" alt="{{ service.image_alt }}" fetchpriority="high" decoding="async"><span class="service-detail-visual__label">TECHNOMAX · {{ service.label|upper }}</span></div>
+</section>
+<section class="service-detail-content">
+  <div class="service-points"><p class="eyebrow">REQUEST DETAILS</p><h2>Useful context.<br><em>Clear next steps.</em></h2><ul>{% for point in service.points %}<li><span aria-hidden="true">↗</span>{{ point }}</li>{% endfor %}</ul></div>
+  <div class="service-promise"><span class="service-promise-mark" aria-hidden="true">✳</span><p>Technomax's public profile lists installation, training, on-site support, and after-sales service. Scope for the selected equipment, location, and request will be confirmed directly.</p><a href="#service-request" class="text-link">Share your requirements <span>↓</span></a></div>
+</section>
+<section class="service-request-section" id="service-request">
+  <div class="service-request-intro"><p class="eyebrow"><span class="eyebrow-line"></span> SERVICE TICKET</p><h2>Let’s start with<br>the <em>details.</em></h2><p>Fields marked * are required. Your information is stored to help the service desk review this request.</p><div class="service-form-note"><strong>Safety first</strong><span>Do not include patient information. For urgent safety concerns, follow the equipment manufacturer’s instructions and your local emergency procedures.</span></div></div>
+  <form class="form-card service-request-form" method="post" action="{{ url_for('service_page', service_type=service_type) }}" enctype="multipart/form-data">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <div class="form-card-heading"><span>01 — CONTACT &amp; CLINIC</span><span>* Required fields</span></div>
+    <div class="field-grid">
+      <label>Customer name *<input name="name" autocomplete="name" maxlength="160" required></label>
+      <label>Clinic name *<input name="clinic_name" autocomplete="organization" maxlength="160" required></label>
+      <label>Email *<input type="email" name="email" autocomplete="email" maxlength="160" required></label>
+      <label>Phone *<input type="tel" name="phone" autocomplete="tel" maxlength="40" required placeholder="+91 00000 00000"></label>
+      <label class="field-full">Clinic location / city *<input name="location" autocomplete="street-address" maxlength="300" required placeholder="City, state, or service address"></label>
+    </div>
+    <div class="form-card-heading"><span>02 — EQUIPMENT</span><span>Help us identify the unit</span></div>
+    <div class="field-grid">
+      <label>Equipment category *<select name="equipment_category" required><option value="">Choose a category</option>{% for category in categories %}<option>{{ category }}</option>{% endfor %}</select></label>
+      <label>Brand{% if service_type in ['repair','technical-support'] %} *{% endif %}<input name="brand" maxlength="120" {% if service_type in ['repair','technical-support'] %}required{% endif %}></label>
+      <label>Model number{% if service_type in ['repair','technical-support'] %} *{% endif %}<input name="model_number" maxlength="100" {% if service_type in ['repair','technical-support'] %}required{% endif %}></label>
+      {% if service_type in ['repair','warranty-support'] %}<label>Serial number{% if service_type == 'warranty-support' %} *{% endif %}<input name="serial_number" maxlength="120" {% if service_type == 'warranty-support' %}required{% endif %}></label>{% endif %}
+      {% if service_type in ['repair','warranty-support'] %}<label>Purchase date<input type="date" name="purchase_date" max="{{ purchase_date_max }}"></label>{% endif %}
+      <label>Preferred service method *<select name="preferred_method" required><option value="">Choose a method</option>{% for method in methods %}<option>{{ method }}</option>{% endfor %}</select></label>
+      {% if service_type == 'technical-support' %}<label>Issue type *<select name="issue_type" required><option value="">Choose an issue type</option>{% for issue_type in issue_types %}<option>{{ issue_type }}</option>{% endfor %}</select></label><label>Priority *<select name="priority" required><option>Normal</option><option>High</option><option>Urgent</option></select></label>{% endif %}
+    </div>
+    <div class="form-card-heading"><span>03 — REQUEST DETAILS</span></div>
+    <label class="service-description-label">{{ 'Problem description' if service_type == 'repair' else 'How can we help?' }} *<textarea name="description" rows="5" minlength="8" maxlength="3000" required placeholder="{% if service_type == 'repair' %}Describe the problem, when it started, and any visible error messages.{% elif service_type == 'technical-support' %}Describe the issue, any error message, and steps already tried. Do not include patient information.{% else %}Share your requirements, equipment context, preferred timing, and any other relevant details.{% endif %}"></textarea></label>
+    {% if service_type == 'repair' %}<label class="service-upload-label">Image or document attachment <input type="file" name="attachment" accept=".jpg,.jpeg,.png,.webp,.pdf,image/jpeg,image/png,image/webp,application/pdf"><small>Optional · one JPEG, PNG, WebP, or PDF · maximum 8 MB. Attachments are kept private to administrators.</small></label>{% endif %}
+    {% if service_type == 'technical-support' %}<p class="privacy-note">Priority is a routing hint and does not guarantee a response time. Do not submit protected health information.</p>{% endif %}
+    <button class="button button-dark" type="submit">Submit {{ service.label|lower }} request <span>↗</span></button>
+  </form>
+</section>
+<section class="service-faq-section"><p class="eyebrow"><span class="eyebrow-line"></span> {{ service.label|upper }} · FAQ</p><h2>Before you <em>begin.</em></h2><div class="service-faq-list">{% for question, answer in service.faqs %}<details><summary>{{ question }}</summary><p>{{ answer }}</p></details>{% endfor %}</div></section>
+{% endblock %}

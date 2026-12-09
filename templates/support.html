@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Technical Support — Technomax Corporation{% endblock %}
+{% block content %}
+<section class="form-layout support-layout">
+  <div class="form-intro"><p class="eyebrow"><span class="eyebrow-line"></span> SERVICE &amp; SUPPORT</p><h1>Let’s get your<br>practice <em>moving.</em></h1><p>Something needs attention? Send the details and we’ll record a service request for follow-up. Urgent safety concerns should be handled through your local emergency and equipment-safety procedures.</p><div class="support-points"><div><span>01</span><p><strong>Tell us what’s happening</strong><br>Include equipment and the issue.</p></div><div><span>02</span><p><strong>We’ll review your request</strong><br>A follow-up can be arranged.</p></div><div><span>03</span><p><strong>Plan the next step</strong><br>Timing and service scope are confirmed directly.</p></div></div></div>
+  <form class="form-card" method="post" action="{{ url_for('support') }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <div class="form-card-heading"><span>01 — SERVICE REQUEST</span><span>* Required fields</span></div>
+    <div class="field-grid"><label>Full name *<input name="name" autocomplete="name" required maxlength="160" placeholder="Your name"></label><label>Work email *<input name="email" type="email" autocomplete="email" required maxlength="160" placeholder="you@practice.com"></label><label>Phone *<input name="phone" type="tel" autocomplete="tel" required maxlength="40" placeholder="+91 00000 00000"></label><label>Equipment / model *<input name="equipment" required maxlength="160" placeholder="Equipment name or model"></label><label class="field-full">Practice location *<input name="location" autocomplete="street-address" required maxlength="300" placeholder="City, region"></label><label class="field-full">What needs attention? *<textarea name="issue" rows="5" minlength="8" maxlength="2000" required placeholder="Describe the issue and when it started"></textarea></label></div>
+    <p class="privacy-note">This demo stores your service request locally; it does not dispatch a technician or send email.</p><button class="button button-dark" type="submit">Submit service request <span>↗</span></button>
+  </form>
+</section>
+{% endblock %}

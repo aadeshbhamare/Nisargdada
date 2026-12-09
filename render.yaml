@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: technomax-nisargdada-api
+    runtime: python
+    plan: 0.5c-512mb
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: waitress-serve --listen=0.0.0.0:$PORT app:app
+    healthCheckPath: /
+    disk:
+      name: technomax-app-data
+      mountPath: /opt/render/project/src/instance
+      sizeGB: 1
+    envVars:
+      - key: FLASK_DEBUG
+        value: "0"
+      - key: COOKIE_SECURE
+        value: "1"
+      - key: FLASK_SECRET_KEY
+        generateValue: true
+      - key: ADMIN_USERNAME
+        value: admin
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: DATABASE_PATH
+        value: /opt/render/project/src/instance/nova.db
+      - key: SERVICE_UPLOAD_FOLDER
+        value: /opt/render/project/src/instance/service_uploads
+      - key: SITE_URL
+        value: https://technomax-nisargdada.netlify.app

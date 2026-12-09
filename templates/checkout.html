@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Checkout — Technomax Corporation{% endblock %}
+{% block content %}
+<section class="page-hero page-hero-compact"><p class="eyebrow"><span class="eyebrow-line"></span> SECURE CHECKOUT</p><h1>Delivery, then <em>payment.</em></h1><p>Your order is not placed until the payment provider confirms a captured payment.</p></section>
+<section class="checkout-layout">
+  <form class="form-card checkout-form" method="post" action="{{ url_for('create_checkout_payment') }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <div class="form-card-heading"><span>01 — CUSTOMER</span><span>{{ customer.email }}</span></div>
+    <label>Account name<input value="{{ customer.name }}" readonly></label>
+    <label>Email<input value="{{ customer.email }}" readonly></label>
+    <div class="field-grid">
+      <label class="field-full">Phone number *<input name="phone" type="tel" autocomplete="tel" required maxlength="40" placeholder="+91 00000 00000"></label>
+    </div>
+    <div class="form-card-heading"><span>02 — SHIPPING ADDRESS</span><span>* Required fields</span></div>
+    <div class="field-grid">
+      <label>Recipient name *<input name="shipping_name" autocomplete="shipping name" value="{{ customer.name }}" required maxlength="160"></label>
+      <label>Country *<input name="shipping_country" autocomplete="shipping country-name" value="India" required maxlength="80"></label>
+      <label class="field-full">Address *<textarea name="shipping_address" autocomplete="shipping street-address" rows="3" required maxlength="500"></textarea></label>
+      <label>City *<input name="shipping_city" autocomplete="shipping address-level2" required maxlength="120"></label>
+      <label>State *<input name="shipping_state" autocomplete="shipping address-level1" required maxlength="120"></label>
+      <label>Postal code *<input name="shipping_postal_code" autocomplete="shipping postal-code" required maxlength="20"></label>
+    </div>
+    <label class="checkbox-field"><input type="checkbox" name="billing_same" value="1" checked data-billing-same> Billing address is the same as shipping</label>
+    <fieldset id="billing-fields" class="field-grid" hidden><legend>Billing address</legend>
+      <label>Name *<input name="billing_name" autocomplete="billing name" maxlength="160"></label>
+      <label>Country *<input name="billing_country" autocomplete="billing country-name" value="India" maxlength="80"></label>
+      <label class="field-full">Address *<textarea name="billing_address" autocomplete="billing street-address" rows="3" maxlength="500"></textarea></label>
+      <label>City *<input name="billing_city" autocomplete="billing address-level2" maxlength="120"></label>
+      <label>State *<input name="billing_state" autocomplete="billing address-level1" maxlength="120"></label>
+      <label>Postal code *<input name="billing_postal_code" autocomplete="billing postal-code" maxlength="20"></label>
+    </fieldset>
+    {% if pricing_error %}<p class="error-state" role="alert">{{ pricing_error }}</p>{% endif %}
+    {% if not payments_available %}<p class="error-state" role="status">Online payments are not enabled. Configure Razorpay and explicitly set STORE_LIVE=1 after verifying the catalog. No payment will be simulated.</p>{% endif %}
+    <button class="button button-dark" type="submit" {% if not totals or not payments_available %}disabled{% endif %}>Continue to secure payment <span>↗</span></button>
+  </form>
+  <aside class="cart-summary checkout-summary"><p class="eyebrow">YOUR ORDER</p>
+    {% for product in products %}<div class="checkout-line"><span>{{ product.quantity }} × {{ product.name }}</span><strong>{{ product.line_total|inr }}</strong></div>{% endfor %}
+    {% if totals %}<div><span>Subtotal</span><strong>{{ totals.subtotal|inr }}</strong></div>{% if totals.discount %}<div><span>Discount{% if totals.coupon %} · {{ totals.coupon.code }}{% endif %}</span><strong>−{{ totals.discount|inr }}</strong></div>{% endif %}<div><span>Shipping</span><strong>{{ totals.shipping|inr }}</strong></div><div><span>Tax</span><strong>{{ totals.tax|inr }}</strong></div><div class="cart-total"><span>Total · INR</span><strong>{{ totals.total|inr }}</strong></div>{% endif %}
+    <p>Card details are entered only in Razorpay Checkout and are never stored by this site.</p><a class="cart-quote-link" href="{{ url_for('cart') }}">← Return to cart</a>
+  </aside>
+</section>
+{% endblock %}

@@ -1,0 +1,2750 @@
+{
+  "categories": [
+    {
+      "name": "Vein Finder",
+      "slug": "vein-finder",
+      "intro": "Handheld and electronic vein-viewing listings include the V101 series, a neonatal viewer, an infrared torch and a V200 unit. Confirm clinical suitability with qualified practitioners."
+    },
+    {
+      "name": "Energy Saver",
+      "slug": "energy-saver",
+      "intro": "Published listings cover refrigerator defrosting, deep-freezer energy saving and air-conditioner controllers. Confirm electrical compatibility and independently verify any source-listed savings claims."
+    },
+    {
+      "name": "Dental Equipment",
+      "slug": "dental-equipment",
+      "intro": "The source range includes Vibradent, reusable micro-surgical suction tips, dental charging timers and RVG sensor repair. Confirm intended clinical use, compatibility and service scope with Technomax."
+    },
+    {
+      "name": "Medical Equipments",
+      "slug": "medical-equipments",
+      "intro": "The source catalogue lists C-Infra breast and neonatal transillumination equipment and the Oxyrise LT5 apparatus. These listings are not a substitute for clinical assessment."
+    },
+    {
+      "name": "Oral Cancer Screening Equipment",
+      "slug": "oral-cancer-screening-equipment",
+      "intro": "The source lists C Ultra V301 and V610 oral-screening devices. Any screening result requires qualified clinical interpretation; these listings do not establish a diagnosis."
+    },
+    {
+      "name": "Energy Meter",
+      "slug": "energy-meter",
+      "intro": "Two DC energy-meter listings describe measurement and monitoring for renewable-energy and solar-panel applications. Confirm the electrical configuration before installation."
+    },
+    {
+      "name": "RVG Sensor",
+      "slug": "rvg-sensor",
+      "intro": "The dedicated TMCorp category describes workshop-based dental RVG sensor repair, including cable and interface work for several listed sensor families. Assessment is required to confirm compatibility and turnaround."
+    },
+    {
+      "name": "Timer Switch",
+      "slug": "timer-switch",
+      "intro": "Listings include a retrofit appliance timer and a cyclic street-light controller. Verify load, wiring and installation requirements before use."
+    },
+    {
+      "name": "Air Purifier",
+      "slug": "air-purifier",
+      "intro": "The source lists the Instakil car air purifier with a 12 V vehicle supply and an adaptor option. Follow manufacturer instructions and verify applicable safety guidance."
+    },
+    {
+      "name": "Automatic Voltage Protector",
+      "slug": "automatic-voltage-protector",
+      "intro": "A single-phase AC protector is listed for disconnecting compatible equipment during over- or under-voltage conditions. Confirm the load and operating range."
+    },
+    {
+      "name": "Ultra Violet Air Sanitizer",
+      "slug": "ultra-violet-air-sanitizer",
+      "intro": "The source lists a mobile 24 V ultraviolet air-sanitizing unit. UV exposure can be hazardous; operation and room occupancy must follow verified manufacturer safety instructions."
+    },
+    {
+      "name": "Battery Cooling",
+      "slug": "battery-cooling",
+      "intro": "The source describes direct-terminal cooling for UPS battery systems, with optional heating and communications. Confirm configuration, electrical ratings and source-reported performance claims."
+    },
+    {
+      "name": "Digital Home UPS",
+      "slug": "digital-home-ups",
+      "intro": "A 600 VA single-phase home UPS listing describes sealed lead-acid battery support, charge monitoring and configurable power modes. Verify battery and load compatibility."
+    },
+    {
+      "name": "Programmable Digital Timer",
+      "slug": "programmable-digital-timer",
+      "intro": "The FT-07A listing specifies an automatic single-phase timer with 230 V AC supply and 7 A current rating. Confirm the connected load and schedule requirements."
+    },
+    {
+      "name": "Ionizers",
+      "slug": "ionizers",
+      "intro": "The source lists an Ionex air ionizer for indoor use with a stated 230 V AC input and coverage up to 250 sq. ft. Ion-generation and air-quality claims are source statements, not independently verified."
+    }
+  ],
+  "products": [
+    {
+      "slug": "cvein-vein-viewer",
+      "name": "Cvein Vein Viewer",
+      "brand": "C VEIN",
+      "model_number": "V101",
+      "sku": null,
+      "category": "vein-finder",
+      "product_type": "Portable vein viewer",
+      "summary": "Near-infrared vein visualization for clinical access workflows.",
+      "description": "TMCorp describes the Cvein Vein Viewer as a handheld device that uses near-infrared light to make superficial veins more visible. The source listing describes rechargeable power, multi-level intensity control, an auto-off timer, micro-USB charging, and use in hospital and routine blood-draw settings. Use only as an aid to a trained practitioner; it does not replace clinical assessment.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Near-infrared vein visualization",
+        "Rechargeable Li-ion battery",
+        "Multi-level intensity control",
+        "Auto-off timer and micro-USB charging"
+      ],
+      "applications": [
+        "Hospital use",
+        "Routine blood draws",
+        "Clinical vein access"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 25,000 / unit"
+        },
+        {
+          "label": "Application",
+          "value": "Hospital"
+        },
+        {
+          "label": "Detection",
+          "value": "Blood pattern"
+        },
+        {
+          "label": "Number of LEDs",
+          "value": "8"
+        },
+        {
+          "label": "Weight",
+          "value": "65 g"
+        },
+        {
+          "label": "Internal / ring diameter",
+          "value": "20 mm"
+        },
+        {
+          "label": "Brand",
+          "value": "C VEIN"
+        },
+        {
+          "label": "Ideal for",
+          "value": "Adults"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        },
+        {
+          "label": "Dimensions",
+          "value": "110 × 57 × 12 mm"
+        },
+        {
+          "label": "Battery",
+          "value": "Li-ion"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=Al9j0_yXqIw",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://4.imimg.com/data4/MM/HD/MY-3840630/vein-detector.jpg",
+          "alt": "Cvein Vein Viewer by Technomax Corporation"
+        },
+        {
+          "url": "https://5.imimg.com/data5/TE/LK/MY-3840630/vein-finder-500x500.jpg",
+          "alt": "Cvein Vein Viewer ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/WF/YK/MY-3840630/vein-finder-500x500.jpg",
+          "alt": "Cvein Vein Viewer ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/PW/PK/MY-3840630/vein-finder-500x500.jpg",
+          "alt": "Cvein Vein Viewer ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "vein-finder-torch",
+      "name": "Vein Finder Torch",
+      "brand": "C VEIN",
+      "model_number": "V10",
+      "sku": null,
+      "category": "vein-finder",
+      "product_type": "Infrared vein finder",
+      "summary": "A compact infrared torch for locating superficial veins.",
+      "description": "The source listing presents the Vein Finder Torch as a cost-conscious handheld aid for locating subcutaneous veins, including in paediatric and geriatric care. It uses infrared LEDs and offers settable intensity. Clinical use and suitability should be determined by a qualified practitioner.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Infrared illumination",
+        "24 LEDs",
+        "Settable intensity"
+      ],
+      "applications": [
+        "Paediatric care",
+        "Peripheral vein location"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 5,000 / piece"
+        },
+        {
+          "label": "Type",
+          "value": "Infrared"
+        },
+        {
+          "label": "Detection",
+          "value": "Bifurcations, peripheral veins, refill / flushing of veins"
+        },
+        {
+          "label": "Specialities served",
+          "value": "Paediatrics"
+        },
+        {
+          "label": "Automation grade",
+          "value": "Manual"
+        },
+        {
+          "label": "Number of LEDs",
+          "value": "24"
+        },
+        {
+          "label": "Weight",
+          "value": "55 g"
+        },
+        {
+          "label": "Ideal for",
+          "value": "Children"
+        },
+        {
+          "label": "Intensity",
+          "value": "15 klux, settable"
+        },
+        {
+          "label": "Dimensions",
+          "value": "130 × 70 × 22 mm"
+        },
+        {
+          "label": "Internal diameter",
+          "value": "30 mm"
+        },
+        {
+          "label": "Connector",
+          "value": "MIC female"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=Al9j0_yXqIw",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SA/WD/MY-3840630/vein-finder-torch-500x500.jpg",
+          "alt": "C VEIN Vein Finder Torch"
+        },
+        {
+          "url": "https://5.imimg.com/data5/KQ/FK/MY-3840630/v_10_2-500x500.jpg",
+          "alt": "Vein Finder Torch ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/UX/OA/MY-3840630/v_10_3-500x500.jpg",
+          "alt": "Vein Finder Torch ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "vein-finder-pediatric-intensive-care",
+      "name": "Vein Finder For Pediatric Intensive Care",
+      "brand": "C VEIN",
+      "model_number": "V101W",
+      "sku": null,
+      "category": "vein-finder",
+      "product_type": "Portable vein finder",
+      "summary": "A portable vein finder listed for adults and children.",
+      "description": "TMCorp lists this portable C VEIN unit for peripheral vein detection in adults and children. The listing identifies eight LEDs, rechargeable Li-ion power, and a 3,000-lux intensity. Clinical suitability should be reviewed by a qualified practitioner.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Portable configuration",
+        "Eight LEDs",
+        "Rechargeable Li-ion battery"
+      ],
+      "applications": [
+        "Adult and paediatric care",
+        "Peripheral vein detection"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 13,750 / unit"
+        },
+        {
+          "label": "Type",
+          "value": "Portable"
+        },
+        {
+          "label": "Detection",
+          "value": "Peripheral veins"
+        },
+        {
+          "label": "Number of LEDs",
+          "value": "8"
+        },
+        {
+          "label": "Weight",
+          "value": "65 g"
+        },
+        {
+          "label": "Ideal for",
+          "value": "Adults and children"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        },
+        {
+          "label": "Dimensions",
+          "value": "110 × 57 × 12 mm"
+        },
+        {
+          "label": "Intensity",
+          "value": "3,000 lux"
+        },
+        {
+          "label": "Battery",
+          "value": "Li-ion"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2022/5/KZ/YH/IK/3840630/vein-finder-for-pediatric-intensive-care-500x500.jpg",
+          "alt": "C VEIN portable vein finder listed for pediatric intensive care"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2024/2/384078964/YD/AD/IT/3840630/vein-finder-for-pediatric-intensive-care-500x500.jpg",
+          "alt": "Vein Finder For Pediatric Intensive Care ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "cvein-neonatal-vein-viewer",
+      "name": "Cvein Neonatal Vein Viewer",
+      "brand": "C VEIN",
+      "model_number": "V102",
+      "sku": "V102",
+      "category": "vein-finder",
+      "product_type": "Neonatal vein viewer",
+      "summary": "A portable transillumination viewer designed for neonatal limbs.",
+      "description": "The Cvein Neonatal Vein Viewer is described by TMCorp as a portable device designed for the small limbs of neonates. The source listing identifies transillumination, six LEDs, and a 0.6 W power rating. Use and interpretation belong to qualified clinical staff.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Designed for neonatal limbs",
+        "Transillumination method",
+        "Six LEDs"
+      ],
+      "applications": [
+        "Paediatrics",
+        "Hospital diagnostics"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 12,000 / unit"
+        },
+        {
+          "label": "Type",
+          "value": "Portable"
+        },
+        {
+          "label": "Specialities served",
+          "value": "Paediatrics"
+        },
+        {
+          "label": "Category",
+          "value": "Diagnostic"
+        },
+        {
+          "label": "Colour",
+          "value": "Black"
+        },
+        {
+          "label": "Automation grade",
+          "value": "Manual"
+        },
+        {
+          "label": "Number of LEDs",
+          "value": "6"
+        },
+        {
+          "label": "Folded",
+          "value": "No"
+        },
+        {
+          "label": "Weight",
+          "value": "300 g"
+        },
+        {
+          "label": "Usage / application",
+          "value": "Hospital"
+        },
+        {
+          "label": "Hands-on time",
+          "value": "10 minutes"
+        },
+        {
+          "label": "Measuring method",
+          "value": "Transillumination"
+        },
+        {
+          "label": "Power",
+          "value": "0.6 W"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=Al9j0_yXqIw",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SH/OB/MY-3840630/cvein-neo-natal-vein-viewer-500x500.jpg",
+          "alt": "Cvein Neonatal Vein Viewer"
+        }
+      ]
+    },
+    {
+      "slug": "cvein-v101w-vein-finder",
+      "name": "Cvein V101w Vein Finder",
+      "brand": "C VEIN",
+      "model_number": "V101W",
+      "sku": null,
+      "category": "vein-finder",
+      "product_type": "Handheld vein finder",
+      "summary": "A rechargeable handheld infrared vein finder.",
+      "description": "TMCorp describes the Cvein V101W as a rechargeable handheld device for finding veins in adults and paediatric patients. The listed usage areas include blood banks, home care, ambulances, clinics, and hospitals.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "The source listing states a one-year warranty; confirm applicable terms.",
+      "features": [
+        "Handheld device",
+        "Infrared light source",
+        "Rechargeable power"
+      ],
+      "applications": [
+        "Blood bank",
+        "Home care",
+        "Ambulance",
+        "Clinic",
+        "Hospital"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 5,000 / piece"
+        },
+        {
+          "label": "Application",
+          "value": "All age groups"
+        },
+        {
+          "label": "Power source",
+          "value": "Rechargeable"
+        },
+        {
+          "label": "Weight",
+          "value": "Up to 300 g"
+        },
+        {
+          "label": "Warranty",
+          "value": "1 year"
+        },
+        {
+          "label": "Device type",
+          "value": "Handheld"
+        },
+        {
+          "label": "Light source",
+          "value": "Infrared"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/ANDROID/Default/2026/9/648930320/HR/JA/AG/3840630/product-jpeg-500x500.jpg",
+          "alt": "Cvein V101w Vein Finder"
+        }
+      ]
+    },
+    {
+      "slug": "sclerotherapy-chemotherapy-dialysis-vein-finder",
+      "name": "Sclerotherapy Chemotherapy Dialysis Vein Finder",
+      "brand": "C VEIN",
+      "model_number": "V200",
+      "sku": null,
+      "category": "vein-finder",
+      "product_type": "Vein visualization instrument",
+      "summary": "A vein viewer listed for sclerotherapy, dialysis, and chemotherapy workflows.",
+      "description": "TMCorp lists the V200 vein viewer for sclerotherapy, dialysis, and chemotherapy settings. The device specifications include adjustable 20–400 lux intensity, an LCD interface, and a 230 V AC supply. It is an aid for qualified practitioners, not a substitute for clinical judgment.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Adjustable intensity",
+        "20 × 4 LCD",
+        "10-minute auto-off"
+      ],
+      "applications": [
+        "Sclerotherapy",
+        "Dialysis",
+        "Chemotherapy"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 1,75,000 / unit"
+        },
+        {
+          "label": "Detection",
+          "value": "Peripheral veins, bifurcations, refill / flushing of veins"
+        },
+        {
+          "label": "Type",
+          "value": "Vein viewer"
+        },
+        {
+          "label": "Material",
+          "value": "Plastic"
+        },
+        {
+          "label": "Weight",
+          "value": "1,200 g"
+        },
+        {
+          "label": "Ideal for",
+          "value": "Adults"
+        },
+        {
+          "label": "Intensity",
+          "value": "20–400 lux"
+        },
+        {
+          "label": "Auto-off",
+          "value": "10 minutes"
+        },
+        {
+          "label": "Display",
+          "value": "20 × 4 LCD"
+        },
+        {
+          "label": "Power supply",
+          "value": "230 V AC"
+        },
+        {
+          "label": "Dimensions",
+          "value": "275 × 205 × 80 mm"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2024/2/384077695/SH/UI/PX/3840630/sclerotherapy-chemotherapy-dialysis-vein-finder-500x500.jpg",
+          "alt": "C VEIN Sclerotherapy Chemotherapy Dialysis Vein Finder"
+        }
+      ]
+    },
+    {
+      "slug": "refrigerator-protector-defroster",
+      "name": "Refrigerator Protector Defroster",
+      "brand": "ICON",
+      "model_number": null,
+      "sku": null,
+      "category": "energy-saver",
+      "product_type": "Refrigerator energy saver",
+      "summary": "A refrigerator voltage protector with a user-set off period.",
+      "description": "TMCorp describes this product as a refrigerator protector and defroster with a user-set off period at night. The source page states voltage cut-offs and a one-kilowatt capacity; confirm appliance compatibility and timing settings before ordering.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "User-set off time",
+        "Voltage protection",
+        "Listed for refrigerator energy saving"
+      ],
+      "applications": [
+        "Single-door and multi-door refrigerators"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 2,980 / unit"
+        },
+        {
+          "label": "Minimum order quantity",
+          "value": "1 unit"
+        },
+        {
+          "label": "Usage",
+          "value": "Refrigerator energy saving"
+        },
+        {
+          "label": "Colour",
+          "value": "White"
+        },
+        {
+          "label": "Material",
+          "value": "Plastic"
+        },
+        {
+          "label": "Low cut",
+          "value": "170 V AC"
+        },
+        {
+          "label": "High cut",
+          "value": "280 V AC"
+        },
+        {
+          "label": "On delay",
+          "value": "5 seconds"
+        },
+        {
+          "label": "Capacity",
+          "value": "1,000 W"
+        },
+        {
+          "label": "Off time",
+          "value": "Settable; source default 12 AM–4 AM"
+        },
+        {
+          "label": "Dimensions",
+          "value": "90 × 85 × 55 mm"
+        },
+        {
+          "label": "Weight",
+          "value": "300 g"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        },
+        {
+          "label": "Source-listed patent status",
+          "value": "Patent applied"
+        },
+        {
+          "label": "Items dealt in",
+          "value": "New only"
+        },
+        {
+          "label": "Source-listed production capacity",
+          "value": "200 units per month"
+        },
+        {
+          "label": "Source-listed delivery time",
+          "value": "2 days; confirm current schedule"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=0DuPTku6leM",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/DT/FB/MY-3840630/refrigerator-protector-defroster-500x500.jpg",
+          "alt": "Technomax refrigerator protector defroster"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2024/2/384078200/KK/TR/TP/3840630/refrigerator-protector-defroster-500x500.jpg",
+          "alt": "Refrigerator Protector Defroster ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "air-conditioning-energy-saver",
+      "name": "Air Conditioning Energy Saver Power Saver",
+      "brand": "Technomax",
+      "model_number": null,
+      "sku": null,
+      "category": "energy-saver",
+      "product_type": "Air-conditioner energy saver",
+      "summary": "An energy saver listed for split, window, and cassette air conditioners.",
+      "description": "The TMCorp source page lists this power saver for split, window, and cassette air conditioners. Its published specifications include programmable operating periods, voltage cut-offs, an LCD interface, and a 400 W rating.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Voltage cut-off protection",
+        "20 × 4 alphanumeric LCD",
+        "Programmable operating periods"
+      ],
+      "applications": [
+        "Split air conditioners",
+        "Window air conditioners",
+        "Cassette air conditioners"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 13,000 / unit"
+        },
+        {
+          "label": "Application",
+          "value": "Split, window, and cassette air conditioners"
+        },
+        {
+          "label": "Usage",
+          "value": "Industrial"
+        },
+        {
+          "label": "Power",
+          "value": "400 W"
+        },
+        {
+          "label": "Main input",
+          "value": "240 V AC"
+        },
+        {
+          "label": "High cut",
+          "value": "280 V AC"
+        },
+        {
+          "label": "Low cut",
+          "value": "170 V AC"
+        },
+        {
+          "label": "Mains on delay",
+          "value": "30 seconds max"
+        },
+        {
+          "label": "Minimum temperature limit",
+          "value": "18 °C"
+        },
+        {
+          "label": "LCD",
+          "value": "20 × 4 alphanumeric"
+        },
+        {
+          "label": "Dimensions",
+          "value": "175 × 70 × 185 mm"
+        },
+        {
+          "label": "Maximum periods",
+          "value": "60 minutes"
+        },
+        {
+          "label": "Maximum duty cycle",
+          "value": "2 minutes"
+        },
+        {
+          "label": "Maximum hours",
+          "value": "12"
+        },
+        {
+          "label": "Minimum order quantity",
+          "value": "1 unit"
+        },
+        {
+          "label": "Items dealt in",
+          "value": "New only"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://4.imimg.com/data4/UV/WJ/MY-3840630/energy-saver-for-air-conditioner-500x500.jpg",
+          "alt": "Technomax air conditioning energy saver"
+        }
+      ]
+    },
+    {
+      "slug": "deep-freezer-energy-saver",
+      "name": "Deep Freezer Energy Saver",
+      "brand": "Icool",
+      "model_number": null,
+      "sku": null,
+      "category": "energy-saver",
+      "product_type": "Deep-freezer energy saver",
+      "summary": "A single-phase energy saver listed for ice-cream freezers.",
+      "description": "TMCorp lists this device for ice-cream freezers and describes it as a single-phase 230 V AC unit rated at 1,000 W. Published specifications include high- and low-voltage cut-offs and a settable off time.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Voltage cut-offs",
+        "Settable off time",
+        "Single-phase supply"
+      ],
+      "applications": [
+        "Ice-cream freezers"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 2,450 / unit"
+        },
+        {
+          "label": "Usage",
+          "value": "Energy saver for ice-cream freezer"
+        },
+        {
+          "label": "Phase",
+          "value": "Single"
+        },
+        {
+          "label": "Voltage",
+          "value": "230 V AC"
+        },
+        {
+          "label": "Power",
+          "value": "1,000 W"
+        },
+        {
+          "label": "Low cut",
+          "value": "170 V AC"
+        },
+        {
+          "label": "High cut",
+          "value": "280 V AC"
+        },
+        {
+          "label": "On delay",
+          "value": "5 seconds"
+        },
+        {
+          "label": "Off time",
+          "value": "Settable"
+        },
+        {
+          "label": "Brand",
+          "value": "Icool"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2024/2/384078618/KK/EC/PC/3840630/deep-freezer-energy-saver-500x500.jpg",
+          "alt": "Icool deep freezer energy saver"
+        }
+      ]
+    },
+    {
+      "slug": "ac-energy-saver",
+      "name": "AC Energy Saver",
+      "brand": "ICON",
+      "model_number": null,
+      "sku": null,
+      "category": "energy-saver",
+      "product_type": "Air-conditioner controller",
+      "summary": "An air-conditioner controller with voltage protection and programmable modes.",
+      "description": "The TMCorp page lists this ICON unit for home use and states a 230 V AC input, a 400 W rating, and high- and low-voltage cut-offs. The source also lists timer, display, and remote-control features; confirm supported configurations and operating claims before purchase.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "High- and low-voltage protection",
+        "Backlit display",
+        "Real-time clock and calendar",
+        "On/off scheduling"
+      ],
+      "applications": [
+        "Home air-conditioning"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 13,000 / unit"
+        },
+        {
+          "label": "Power",
+          "value": "400 W"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "55 °C"
+        },
+        {
+          "label": "Mains input voltage",
+          "value": "230 V AC"
+        },
+        {
+          "label": "Mains high cut",
+          "value": "280 V AC"
+        },
+        {
+          "label": "Mains low cut",
+          "value": "170 V AC"
+        },
+        {
+          "label": "Mains on delay",
+          "value": "30 seconds max"
+        },
+        {
+          "label": "Features listed by source",
+          "value": "Six operating modes; backlit display; auxiliary fan connection; daily on-delay; real-time clock; SMS-based control; computer monitoring; redundancy control"
+        },
+        {
+          "label": "Source-listed potential energy saving",
+          "value": "Up to 70%; source claim, not independently verified"
+        },
+        {
+          "label": "Source-listed compatibility",
+          "value": "Window and split air conditioners"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/AM/YU/MY-3840630/ac-controller-for-residential-use-500x500.jpg",
+          "alt": "ICON AC energy saver controller"
+        }
+      ]
+    },
+    {
+      "slug": "vibradent-endo-activator",
+      "name": "Vibradent Endo Activator",
+      "brand": "Technomax",
+      "model_number": "Vibradent",
+      "sku": null,
+      "category": "dental-equipment",
+      "product_type": "Endodontic equipment",
+      "summary": "A rechargeable dental instrument listed for root-canal workflows.",
+      "description": "TMCorp lists the Vibradent Endo Activator for endodontic use and describes interchangeable adaptors for dental GP points, rotary files, and hand files. Verify compatible tips, intended use, and current instructions with the manufacturer before clinical use.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Interchangeable adaptors listed for dental GP points, rotary files, and hand files",
+        "Rechargeable battery"
+      ],
+      "applications": [
+        "Endodontics",
+        "Root-canal workflows"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 26,905 / piece"
+        },
+        {
+          "label": "Treatment",
+          "value": "Root canal"
+        },
+        {
+          "label": "Type",
+          "value": "Endodontic"
+        },
+        {
+          "label": "Usage / application",
+          "value": "Dental hospital"
+        },
+        {
+          "label": "Automation grade",
+          "value": "Semi-automatic"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        },
+        {
+          "label": "Diameter",
+          "value": "26 mm"
+        },
+        {
+          "label": "Height",
+          "value": "190 mm"
+        },
+        {
+          "label": "Weight (as listed)",
+          "value": "120 mm"
+        },
+        {
+          "label": "Power",
+          "value": "3.7 V rechargeable battery"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=RLLafjdth0c",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/EI/IT/ER/SELLER-3840630/vibradent-pain-free-injection-500x500.jpg",
+          "alt": "Technomax Vibradent Endo Activator"
+        },
+        {
+          "url": "https://5.imimg.com/data5/HA/HW/KI/SELLER-3840630/vibradent-pain-free-injection-500x500.jpg",
+          "alt": "Vibradent Endo Activator ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/JB/ER/GK/SELLER-3840630/vibradent-pain-free-injection-500x500.jpg",
+          "alt": "Vibradent Endo Activator ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/VX/YW/XE/SELLER-3840630/vibradent-pain-free-injection-500x500.jpg",
+          "alt": "Vibradent Endo Activator ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/BV/VJ/GC/SELLER-3840630/vibradent-pain-free-injection-500x500.jpg",
+          "alt": "Vibradent Endo Activator ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "micro-surgical-suction-tip",
+      "name": "Micro Surgical Suction Tip",
+      "brand": "Technomax",
+      "model_number": "SJ-01 / SJ-02 / SJ-03",
+      "sku": null,
+      "category": "dental-equipment",
+      "product_type": "Reusable surgical suction tip",
+      "summary": "A reusable stainless-steel micro suction tip listed for endodontic procedures.",
+      "description": "TMCorp describes this stainless-steel suction tip as fitting a regular suction device and helping aspirate irrigating solution during endodontic treatment. The listing identifies it as reusable and autoclavable. Follow the validated reprocessing instructions for the specific instrument.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Stainless steel",
+        "Autoclavable",
+        "Reusable",
+        "Chrome surface finish"
+      ],
+      "applications": [
+        "Micro suction",
+        "Endodontics"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 1,500 / piece"
+        },
+        {
+          "label": "Minimum order quantity",
+          "value": "1 piece"
+        },
+        {
+          "label": "Tip type",
+          "value": "Surgical tip"
+        },
+        {
+          "label": "Material",
+          "value": "Stainless steel"
+        },
+        {
+          "label": "Diameter",
+          "value": "6.35 mm"
+        },
+        {
+          "label": "Length",
+          "value": "10 cm"
+        },
+        {
+          "label": "Usage type",
+          "value": "Reusable"
+        },
+        {
+          "label": "Autoclavable",
+          "value": "Yes"
+        },
+        {
+          "label": "Packaging",
+          "value": "Packet"
+        },
+        {
+          "label": "Colour / finish",
+          "value": "Silver / chrome"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=aPYQrw337BI",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/LJ/TO/IY/SELLER-3840630/suctiontip1-500x500.JPG",
+          "alt": "Technomax Micro Surgical Suction Tip"
+        }
+      ]
+    },
+    {
+      "slug": "dental-timer-switch",
+      "name": "Dental Timer Switch",
+      "brand": "Technomax",
+      "model_number": "T358",
+      "sku": null,
+      "category": "dental-equipment",
+      "product_type": "Dental charging timer",
+      "summary": "A wall-mounted timer for scheduled charging of dental instruments.",
+      "description": "TMCorp describes the Dental Timer Switch as a way to set a three-, five-, or eight-hour charging period for battery-operated dental equipment, after which power is cut off. The source lists endomotors, apex locators, curing lights, and related equipment as examples.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Selectable 3-, 5-, or 8-hour charging periods",
+        "Automatic power cut-off",
+        "Wall mounting"
+      ],
+      "applications": [
+        "Endomotors",
+        "Apex locators",
+        "Endo activators",
+        "Curing lights",
+        "GP cutters"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 1,800 / piece"
+        },
+        {
+          "label": "Rated voltage",
+          "value": "230 V AC"
+        },
+        {
+          "label": "Rated current",
+          "value": "1 A"
+        },
+        {
+          "label": "Keyboard type",
+          "value": "Selector switch"
+        },
+        {
+          "label": "Automation grade",
+          "value": "Automatic"
+        },
+        {
+          "label": "Mounting type",
+          "value": "Wall mounting"
+        },
+        {
+          "label": "Model",
+          "value": "T358"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=T4Amy05EOxY",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/DM/SE/EN/SELLER-3840630/tmrpic2-500x500.jpg",
+          "alt": "Technomax Dental Timer Switch"
+        }
+      ]
+    },
+    {
+      "slug": "dental-rvg-sensor-repairing",
+      "name": "Dental Rvg Sensor Repairing",
+      "brand": "Technomax",
+      "model_number": null,
+      "sku": null,
+      "category": "dental-equipment",
+      "product_type": "Dental X-ray sensor repair",
+      "summary": "Repair service for dental RVG sensors, cables, and interfaces.",
+      "description": "TMCorp offers repair for dental RVG sensor faults, including cable and connection problems, sensor detection errors, inconsistent image acquisition, and black or white images. The source listing describes sensor repair, cable replacement, and communication interface box repair. The published price differs between the dental-equipment and RVG-sensor source pages; request a current assessment and quote.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "The dental-equipment source listing states a one-year warranty; confirm scope and applicability.",
+      "features": [
+        "Cable replacement",
+        "Communication interface box repair",
+        "Sensor fault assessment"
+      ],
+      "applications": [
+        "Dental digital radiography",
+        "RVG sensor repair"
+      ],
+      "specifications": [
+        {
+          "label": "Source-listed prices",
+          "value": "INR 50,000 / piece on Dental Equipment page; INR 1,000 / piece on RVG Sensor page. Confirm the current price."
+        },
+        {
+          "label": "Sensor size",
+          "value": "As per customer requirement"
+        },
+        {
+          "label": "Resolution",
+          "value": "As per customer requirement"
+        },
+        {
+          "label": "Connection",
+          "value": "USB"
+        },
+        {
+          "label": "Bit depth",
+          "value": "16 bit"
+        },
+        {
+          "label": "Cable length",
+          "value": "4 m"
+        },
+        {
+          "label": "Compatible OS",
+          "value": "Windows"
+        },
+        {
+          "label": "Software",
+          "value": "TWAIN"
+        },
+        {
+          "label": "Source-stated warranty",
+          "value": "1 year"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=ibvOgfxfQuk",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2026/8/637183441/FF/WM/AX/3840630/dental-rvg-sensor-500x500.jpg",
+          "alt": "Dental RVG sensor repair service by Technomax Corporation"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2026/8/637191301/AH/OW/HX/3840630/dental-rvg-sensor-500x500.jpg",
+          "alt": "Dental Rvg Sensor Repairing ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2026/8/637191748/OR/JW/HL/3840630/dental-rvg-sensor-500x500.jpg",
+          "alt": "Dental Rvg Sensor Repairing ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/PDFImage/2026/8/637195239/XP/WZ/WX/3840630/dental-rvg-sensor-500x500.png",
+          "alt": "Dental Rvg Sensor Repairing ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "dental-rvg-repair-service",
+      "name": "Dental Rvg Repair Service",
+      "brand": "KODAK / GENDEX / Vatech / Orikam / Woodpecker / ExpectVision",
+      "model_number": null,
+      "sku": null,
+      "category": "rvg-sensor",
+      "product_type": "Workshop-based dental X-ray sensor repair",
+      "summary": "Workshop-based RVG repair listed for multiple sensor brands.",
+      "description": "The dedicated TMCorp RVG Sensor page says RVG sensors of different types and sizes can be repaired and describes cable replacement and communication-interface repairs. It lists Kodak RVG 5 and 6 series, Vatech EZ series, and Gendex / Kavo GXS-700 series among examples. The page lists a one-day service duration; actual timing depends on assessment and parts.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Cable replacement",
+        "Communication-interface box repair",
+        "Workshop-based service",
+        "Listed fault types include sensor detection errors and inconsistent or repeated image acquisition",
+        "Black or white image issues are listed for assessment"
+      ],
+      "applications": [
+        "Dental X-ray sensor repair"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 1,000 / piece (source page; confirm current quote)"
+        },
+        {
+          "label": "Minimum order quantity",
+          "value": "1 piece"
+        },
+        {
+          "label": "Service type",
+          "value": "Repair"
+        },
+        {
+          "label": "Equipment type",
+          "value": "X-ray"
+        },
+        {
+          "label": "Service mode",
+          "value": "Workshop-based"
+        },
+        {
+          "label": "Source-listed service duration",
+          "value": "1 day; subject to assessment"
+        },
+        {
+          "label": "Compatible brands listed",
+          "value": "Kodak, Gendex, Vatech, Orikam, Woodpecker, ExpectVision"
+        },
+        {
+          "label": "Models listed",
+          "value": "Kodak RVG 5 and 6 series; Vatech EZ series; Gendex / Kavo GXS-700 series"
+        },
+        {
+          "label": "Country of origin",
+          "value": "India"
+        },
+        {
+          "label": "Source-reported completed repairs",
+          "value": "More than 300 sensors; company-reported figure"
+        },
+        {
+          "label": "Source-listed voltage",
+          "value": "230 V"
+        },
+        {
+          "label": "Source-listed maximum diameter capacity",
+          "value": "300 mm"
+        },
+        {
+          "label": "Source-listed automation level",
+          "value": "Automatic"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=ibvOgfxfQuk",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2022/8/RO/RA/DV/3840630/dental-rvg-repair-service-500x500.jpg",
+          "alt": "Dental RVG Repair Service"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2022/8/OA/FB/GQ/3840630/dental-rvg-repair-service-500x500.jpg",
+          "alt": "Dental Rvg Repair Service ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2022/8/SI/TY/JT/3840630/dental-rvg-repair-service-500x500.jpg",
+          "alt": "Dental Rvg Repair Service ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "primary-breast-cancer-screening-device",
+      "name": "Primary Breast Cancer Screening Device",
+      "brand": "Technomax Corporation",
+      "model_number": "V401",
+      "sku": null,
+      "category": "medical-equipments",
+      "product_type": "Breast transillumination equipment",
+      "summary": "A breast transillumination device described as an adjunct screening aid.",
+      "description": "TMCorp describes the C-Infra Breast Light as a non-invasive visible-red-light transillumination instrument. The source presents it as an adjunct for clinician evaluation, not a standalone diagnosis. Any screening or diagnostic use must follow current clinical guidance and be performed by qualified professionals.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Visible red-light transillumination",
+        "20 × 4 LCD",
+        "10-minute auto-off"
+      ],
+      "applications": [
+        "Hospital breast-screening workflows under qualified clinical supervision"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 99,80,000 / test"
+        },
+        {
+          "label": "Treatment",
+          "value": "Breast screening"
+        },
+        {
+          "label": "Patient gender",
+          "value": "Female"
+        },
+        {
+          "label": "Automation grade",
+          "value": "Semi-automatic"
+        },
+        {
+          "label": "Body material",
+          "value": "ABS"
+        },
+        {
+          "label": "Usage / application",
+          "value": "Hospital"
+        },
+        {
+          "label": "Type",
+          "value": "Diagnostic"
+        },
+        {
+          "label": "Intensity",
+          "value": "20–400 lux"
+        },
+        {
+          "label": "Auto-off",
+          "value": "10 minutes"
+        },
+        {
+          "label": "Display",
+          "value": "20 × 4 LCD"
+        },
+        {
+          "label": "Power supply",
+          "value": "230 V AC"
+        },
+        {
+          "label": "Dimensions",
+          "value": "275 × 205 × 80 mm"
+        },
+        {
+          "label": "Weight",
+          "value": "1,200 g"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=AhOHp854SQU",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://4.imimg.com/data4/MX/AU/ANDROID-3840630/product-500x500.jpeg",
+          "alt": "Technomax primary breast cancer screening device"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2022/12/GV/TJ/AE/3840630/primary-breast-cancer-screening-device-500x500.jpg",
+          "alt": "Primary Breast Cancer Screening Device ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2022/12/WC/MM/YM/3840630/primary-breast-cancer-screening-device-500x500.jpg",
+          "alt": "Primary Breast Cancer Screening Device ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2022/12/KO/AH/AE/3840630/primary-breast-cancer-screening-device-500x500.jpg",
+          "alt": "Primary Breast Cancer Screening Device ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "neo-nate-pediatric-pneumothorax-screening",
+      "name": "Neo- Nate Pediatric Pneumothorax Screening Medical Equipment",
+      "brand": "C Infra",
+      "model_number": "V201",
+      "sku": null,
+      "category": "medical-equipments",
+      "product_type": "Neonatal transillumination equipment",
+      "summary": "A transillumination instrument listed for neonatal pneumothorax screening workflows.",
+      "description": "The TMCorp source describes the V201 as a digital transillumination instrument for neonatal screening workflows. The product is intended for use by qualified clinical professionals and must not replace imaging, diagnostic assessment, or local clinical protocols.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Digital configuration",
+        "20 × 4 LCD",
+        "10-minute auto-off"
+      ],
+      "applications": [
+        "Neonatal clinical assessment under qualified supervision"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 2,25,000 / unit"
+        },
+        {
+          "label": "Type",
+          "value": "Digital"
+        },
+        {
+          "label": "Material",
+          "value": "Plastic"
+        },
+        {
+          "label": "Usage / application",
+          "value": "Pneumothorax detection"
+        },
+        {
+          "label": "Intensity",
+          "value": "20–400 lux"
+        },
+        {
+          "label": "Auto-off",
+          "value": "10 minutes"
+        },
+        {
+          "label": "Display",
+          "value": "20 × 4 LCD"
+        },
+        {
+          "label": "Power supply",
+          "value": "230 V AC"
+        },
+        {
+          "label": "Dimensions",
+          "value": "275 × 205 × 80 mm"
+        },
+        {
+          "label": "Weight",
+          "value": "1,200 g"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2024/2/384078037/AC/DG/ZX/3840630/neo-nate-pediatric-pneumothorax-screening-medical-equipment-500x500.jpg",
+          "alt": "Neo-Nate Pediatric Pneumothorax Screening Medical Equipment"
+        }
+      ]
+    },
+    {
+      "slug": "oxyrise-laser-therapy-apparatus",
+      "name": "Oxyrise Laser Therapy Apparatus",
+      "brand": "Technomax Corporation",
+      "model_number": "Oxyrise LT5",
+      "sku": null,
+      "category": "medical-equipments",
+      "product_type": "Wearable light-based therapy apparatus",
+      "summary": "A wearable apparatus with five wrist lasers and an optional nasal laser.",
+      "description": "TMCorp lists the Oxyrise LT5 as a self-use wearable apparatus with five wrist lasers and an optional nasal laser. The information is transcribed from the source listing and is not an endorsement of therapeutic effectiveness. Consult a qualified clinician and follow applicable regulatory guidance before use.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "The source lists a one-year warranty; confirm applicable terms.",
+      "features": [
+        "Five wrist lasers",
+        "Optional nasal laser",
+        "Rechargeable battery",
+        "Protective enclosure"
+      ],
+      "applications": [
+        "Wearable use as described by the source; consult a qualified clinician"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 21,500 / unit"
+        },
+        {
+          "label": "Usage / application",
+          "value": "Cold laser therapy (source classification)"
+        },
+        {
+          "label": "Type",
+          "value": "Self-use"
+        },
+        {
+          "label": "Laser configuration",
+          "value": "5 wrist lasers; one optional nasal laser"
+        },
+        {
+          "label": "Weight",
+          "value": "70 g"
+        },
+        {
+          "label": "Frequency",
+          "value": "More than 10 kHz"
+        },
+        {
+          "label": "Operating modes",
+          "value": "Serial pulse, burst"
+        },
+        {
+          "label": "Warranty",
+          "value": "1 year"
+        },
+        {
+          "label": "Included items listed",
+          "value": "Charger, cable, protective enclosure"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://4.imimg.com/data4/EM/YB/ANDROID-3840630/product-500x500.jpeg",
+          "alt": "Oxyrise Laser Therapy Apparatus"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2024/5/421976885/KG/VH/MZ/3840630/oxyrise-laser-therapy-apparatus-500x500.jpg",
+          "alt": "Oxyrise Laser Therapy Apparatus ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "v301-oral-cancer-screening-device",
+      "name": "V301 Oral Cancer Screening Device",
+      "brand": "C Ultra",
+      "model_number": "V301",
+      "sku": null,
+      "category": "oral-cancer-screening-equipment",
+      "product_type": "Oral tissue fluorescence screening equipment",
+      "summary": "An optical spectroscopy light source described for oral-cavity examination.",
+      "description": "TMCorp describes C Ultra as an optical spectroscopy light source using tissue autofluorescence for oral-cavity examination. The source states that it may provide in-situ signatures and guide a clinician in selecting a biopsy site. It is not a diagnosis and must only be used as part of qualified clinical assessment and applicable screening protocols.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Optical spectroscopy light source",
+        "20 × 4 LCD",
+        "10-minute auto-off"
+      ],
+      "applications": [
+        "Oral-cavity examination by qualified dental or medical professionals"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 1,42,50,000 / unit"
+        },
+        {
+          "label": "Operation mode",
+          "value": "Electricity"
+        },
+        {
+          "label": "Type",
+          "value": "Semi-automatic"
+        },
+        {
+          "label": "Usage / application",
+          "value": "Oral therapy (source listing)"
+        },
+        {
+          "label": "Interface",
+          "value": "USB"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Technomax Corporation"
+        },
+        {
+          "label": "Intensity",
+          "value": "20–400 lux"
+        },
+        {
+          "label": "Auto-off",
+          "value": "10 minutes"
+        },
+        {
+          "label": "Display",
+          "value": "20 × 4 LCD"
+        },
+        {
+          "label": "Power supply",
+          "value": "230 V AC"
+        },
+        {
+          "label": "Dimensions",
+          "value": "275 × 205 × 80 mm"
+        },
+        {
+          "label": "Weight",
+          "value": "1,200 g"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        },
+        {
+          "label": "Source-listed equipment type",
+          "value": "Dental hand-pieces"
+        },
+        {
+          "label": "Material",
+          "value": "Plastic"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=76RSFnyyG5I",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2021/2/QX/HM/DU/3840630/oral-cancer-screening-velscope-equivalent-dental-equipment-500x500.jpg",
+          "alt": "C Ultra V301 Oral Cancer Screening Device"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SD/KF/MY-3840630/c-ultra-500x500.jpg",
+          "alt": "V301 Oral Cancer Screening Device ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2022/12/XN/OA/RJ/3840630/v301-oral-cancer-screening-device-500x500.jpg",
+          "alt": "V301 Oral Cancer Screening Device ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2022/12/OK/WF/GC/3840630/v301-oral-cancer-screening-device-500x500.jpg",
+          "alt": "V301 Oral Cancer Screening Device ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "v610-oral-cancer-screening-device",
+      "name": "V610 Oral Cancer Screening Device",
+      "brand": "C Ultra",
+      "model_number": "V310 (source listing)",
+      "sku": null,
+      "category": "oral-cancer-screening-equipment",
+      "product_type": "Oral cancer screening equipment",
+      "summary": "An electricity-powered screening device with telemedicine features listed by the source.",
+      "description": "TMCorp lists the V610 Oral Cancer Screening Device with electricity-powered operation and telemedicine features. The source page labels its model name as V310; this discrepancy is retained for verification. The device is not a standalone diagnosis and requires qualified clinical interpretation.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Telemedicine features listed by source",
+        "20 × 4 LCD",
+        "10-minute auto-off"
+      ],
+      "applications": [
+        "Oral-cavity screening by qualified clinicians"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 1,42,60,000 / unit"
+        },
+        {
+          "label": "Operation mode",
+          "value": "Electricity"
+        },
+        {
+          "label": "Usage / application",
+          "value": "Oral therapy (source listing)"
+        },
+        {
+          "label": "Brand",
+          "value": "C Ultra"
+        },
+        {
+          "label": "Model name",
+          "value": "V310 (as shown on source page; confirm)"
+        },
+        {
+          "label": "Intensity",
+          "value": "20–400 lux"
+        },
+        {
+          "label": "Auto-off",
+          "value": "10 minutes"
+        },
+        {
+          "label": "Display",
+          "value": "20 × 4 LCD"
+        },
+        {
+          "label": "Power supply",
+          "value": "230 V AC"
+        },
+        {
+          "label": "Dimensions",
+          "value": "275 × 205 × 80 mm"
+        },
+        {
+          "label": "Weight",
+          "value": "1,200 g"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Technomax Corporation"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=76RSFnyyG5I",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2024/2/384077145/RM/BV/GH/3840630/v610-oral-cancer-screening-device-500x500.jpg",
+          "alt": "C Ultra V610 Oral Cancer Screening Device"
+        }
+      ]
+    },
+    {
+      "slug": "dc-energy-meter-renewable-systems",
+      "name": "DC Energy Meter for Renewable Energy Systems",
+      "brand": "Technomax Corporation",
+      "model_number": null,
+      "sku": null,
+      "category": "energy-meter",
+      "product_type": "Digital DC energy meter",
+      "summary": "A multi-channel DC meter with logging and remote-monitoring features.",
+      "description": "TMCorp lists this digital DC energy meter for renewable-energy systems. The source describes voltage and energy monitoring across multiple channels, stored peak-generation records, alarms, Modbus communication, and optional GSM messaging.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "On-screen display",
+        "Programmable parameters",
+        "Modbus communication",
+        "Peak-power and anti-theft alarms",
+        "Remote monitoring",
+        "Five-key human-machine interface",
+        "Screwdriver-free calibration (source-listed)",
+        "Real-time clock and calendar",
+        "Time-stamped records"
+      ],
+      "applications": [
+        "Renewable-energy systems",
+        "DC energy measurement"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 5,300 / unit"
+        },
+        {
+          "label": "Phase",
+          "value": "Three"
+        },
+        {
+          "label": "Voltage",
+          "value": "12 V DC"
+        },
+        {
+          "label": "Current",
+          "value": "200 A"
+        },
+        {
+          "label": "Power",
+          "value": "200 kW"
+        },
+        {
+          "label": "Type",
+          "value": "Digital"
+        },
+        {
+          "label": "Display",
+          "value": "LCD"
+        },
+        {
+          "label": "Enclosure",
+          "value": "DIN"
+        },
+        {
+          "label": "Metering",
+          "value": "2- or 4-channel"
+        },
+        {
+          "label": "Logging",
+          "value": "18 days of peak power generation"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2022/5/FJ/GT/BX/3840630/dc-energy-meter-for-renewable-energy-systems-500x500.jpg",
+          "alt": "Technomax DC Energy Meter for Renewable Energy Systems"
+        }
+      ]
+    },
+    {
+      "slug": "dc-energy-meter-solar-panels",
+      "name": "DC Energy Meter For Solar Panels",
+      "brand": "Technomax Corporation",
+      "model_number": null,
+      "sku": null,
+      "category": "energy-meter",
+      "product_type": "Solar DC energy meter",
+      "summary": "A DC energy meter for solar, wind, and other generation systems.",
+      "description": "The source listing describes independent measurement of up to four voltage and current channels, with stored peak-generation data and optional GSM-based monitoring. Listed applications include solar panels, wind turbines, diesel generators, and grid-energy monitoring.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Real-time clock and calendar",
+        "2- or 4-channel metering",
+        "Modbus communication",
+        "Remote monitoring",
+        "Optional GSM messaging",
+        "Screwdriver-free calibration (source-listed)",
+        "Monitoring for modules up to 100 kW (source-listed)",
+        "Solar-panel cleaning alarm (source-listed)"
+      ],
+      "applications": [
+        "Solar panels",
+        "Wind turbines",
+        "Diesel generators",
+        "Grid-energy monitoring"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 5,300 / unit"
+        },
+        {
+          "label": "Phase",
+          "value": "Single"
+        },
+        {
+          "label": "Voltage",
+          "value": "240 V"
+        },
+        {
+          "label": "Current",
+          "value": "12 A"
+        },
+        {
+          "label": "Usage",
+          "value": "Industrial"
+        },
+        {
+          "label": "Type",
+          "value": "Digital"
+        },
+        {
+          "label": "Channels",
+          "value": "Up to 4 voltage and current channels"
+        },
+        {
+          "label": "Memory",
+          "value": "Last 18 days of peak power generation"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2022/5/TO/UI/LX/3840630/dc-energy-meter-for-solar-panels-500x500.jpg",
+          "alt": "Technomax DC Energy Meter for Solar Panels"
+        }
+      ]
+    },
+    {
+      "slug": "timer-switch",
+      "name": "Timer Switch",
+      "brand": "I Switch",
+      "model_number": "I-sw",
+      "sku": null,
+      "category": "timer-switch",
+      "product_type": "Digital timer switch",
+      "summary": "A retrofit timer switch for preset control of connected appliances.",
+      "description": "TMCorp describes this digital timer as a way to switch connected lighting and appliances off at a preset time. The source states that it fits an existing switchboard without wiring changes and lists a ten-minute installation time.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Preset automatic switching",
+        "Designed to fit an existing switchboard",
+        "No wiring change listed"
+      ],
+      "applications": [
+        "Lights",
+        "Fans",
+        "Mosquito repellents",
+        "Phone and laptop chargers"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 1,100 / unit"
+        },
+        {
+          "label": "Programming type",
+          "value": "Digital"
+        },
+        {
+          "label": "Mounting",
+          "value": "Panel mount"
+        },
+        {
+          "label": "Supply voltage",
+          "value": "230 V AC"
+        },
+        {
+          "label": "Switch rating",
+          "value": "10 A"
+        },
+        {
+          "label": "Channels",
+          "value": "1"
+        },
+        {
+          "label": "Rated current",
+          "value": "0.9 A"
+        },
+        {
+          "label": "Power",
+          "value": "200 W"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        },
+        {
+          "label": "Source-listed switch type",
+          "value": "Cell phone; confirm meaning with supplier"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/EA/EC/MY-3840630/timer-switch-500x500.jpg",
+          "alt": "I Switch digital timer switch"
+        }
+      ]
+    },
+    {
+      "slug": "street-light-timer-switch",
+      "name": "Street Light Timer Switch",
+      "brand": "Sunclock",
+      "model_number": "SC-2401",
+      "sku": null,
+      "category": "timer-switch",
+      "product_type": "Digital cyclic timer switch",
+      "summary": "A programmable cyclic timer for street-light on/off control.",
+      "description": "The TMCorp page describes a presettable timer for automatic street-light control, with two programming channels and a digital display. The source lists a 120–320 V operating range; verify the exact load and installation requirements before use.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Two programming channels",
+        "Digital display with backlight",
+        "Multi-event cyclic timer"
+      ],
+      "applications": [
+        "Street-light control"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 7,500 / unit"
+        },
+        {
+          "label": "Rated current",
+          "value": "10 / 40 A"
+        },
+        {
+          "label": "Programming channels",
+          "value": "2"
+        },
+        {
+          "label": "Switch type",
+          "value": "Multi-event cyclic timer"
+        },
+        {
+          "label": "Display",
+          "value": "Digital, backlit"
+        },
+        {
+          "label": "Load capacity",
+          "value": "2.2 kW"
+        },
+        {
+          "label": "Power supply",
+          "value": "230 V AC"
+        },
+        {
+          "label": "Source-listed input range",
+          "value": "120–320 V"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/BC/BU/MY-3840630/street-light-timer-switch-500x500.jpg",
+          "alt": "Sunclock Street Light Timer Switch"
+        }
+      ]
+    },
+    {
+      "slug": "instakil-car-air-purifier",
+      "name": "Instakil Car Air Purifier",
+      "brand": "Instakil",
+      "model_number": null,
+      "sku": null,
+      "category": "air-purifier",
+      "product_type": "Car air purifier and surface sanitizer",
+      "summary": "A 12 V device listed for car air treatment and surface sanitizing.",
+      "description": "TMCorp describes the Instakil car air purifier as a dual-purpose unit for car air treatment and surface sanitizing, powered from a vehicle 12 V outlet or a 12 V adaptor for home use. Follow the product instructions and applicable safety guidance.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "The source listing states a six-month warranty; confirm applicable terms.",
+      "features": [
+        "12 V vehicle power",
+        "12 V adaptor use listed for home",
+        "Air-treatment and surface-sanitizing modes described by source"
+      ],
+      "applications": [
+        "Vehicle",
+        "Home surface treatment with compatible adaptor"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 7,200 / piece"
+        },
+        {
+          "label": "Type of accessory",
+          "value": "Air sanitizer"
+        },
+        {
+          "label": "Colour",
+          "value": "Ultra violet"
+        },
+        {
+          "label": "Warranty",
+          "value": "6 months"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        },
+        {
+          "label": "Power input",
+          "value": "12 V outlet or 12 V adaptor (as listed)"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2021/5/UL/OM/ZC/3840630/uv-car3-500x500.jpg",
+          "alt": "Instakil Car Air Purifier"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2021/5/EX/HH/EU/3840630/uv-car1-500x500.jpg",
+          "alt": "Instakil Car Air Purifier ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2021/5/EL/ES/HR/3840630/instakil-car-air-purifier-500x500.jpg",
+          "alt": "Instakil Car Air Purifier ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "automatic-voltage-protector",
+      "name": "Automatic Voltage Protector",
+      "brand": "Technomax Corporation",
+      "model_number": null,
+      "sku": null,
+      "category": "automatic-voltage-protector",
+      "product_type": "Single-phase AC voltage protector",
+      "summary": "A solid-state protector that disconnects equipment outside preset voltage limits.",
+      "description": "TMCorp describes this automatic voltage protector as disconnecting connected equipment when voltage exceeds or falls below preset limits. Confirm the operating range, compatible load, and installation requirements for the intended equipment.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "The source listing states a one-year warranty; confirm applicable terms.",
+      "features": [
+        "Overvoltage interruption",
+        "Undervoltage interruption",
+        "Single-phase AC"
+      ],
+      "applications": [
+        "Protection of compatible connected equipment"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 1,980 / unit"
+        },
+        {
+          "label": "Type",
+          "value": "Solid-state relay"
+        },
+        {
+          "label": "Voltage type",
+          "value": "AC"
+        },
+        {
+          "label": "Phase",
+          "value": "Single phase"
+        },
+        {
+          "label": "Poles",
+          "value": "1"
+        },
+        {
+          "label": "Material",
+          "value": "ABS"
+        },
+        {
+          "label": "Warranty",
+          "value": "1 year"
+        },
+        {
+          "label": "Frequency",
+          "value": "50 Hz"
+        },
+        {
+          "label": "Power",
+          "value": "750 W"
+        },
+        {
+          "label": "Shape",
+          "value": "Square"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/IA/QM/MY-3840630/automatic-voltage-protector-500x500.jpg",
+          "alt": "Technomax Automatic Voltage Protector"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2024/2/384076684/XP/RY/XE/3840630/automatic-voltage-protector-500x500.jpg",
+          "alt": "Automatic Voltage Protector ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "ultra-violet-air-sanitizer-instakil",
+      "name": "Ultra Violet Air Sanitizer Instakil",
+      "brand": "Technomax Corporation",
+      "model_number": null,
+      "sku": null,
+      "category": "ultra-violet-air-sanitizer",
+      "product_type": "Mobile ultraviolet air sanitizer",
+      "summary": "A mobile 24 V ultraviolet unit listed for air disinfection.",
+      "description": "TMCorp describes this mobile ultraviolet unit as an air-disinfection product. UV exposure can be hazardous; installation, operation, room occupancy, and maintenance must follow the actual manufacturer's instructions and applicable safety regulations. The source page does not establish clinical efficacy.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Mobile positioning",
+        "16 W power",
+        "IP20 rating"
+      ],
+      "applications": [
+        "Air-disinfection workflows under applicable UV safety procedures"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 26,575 / unit"
+        },
+        {
+          "label": "Lighting type",
+          "value": "High-intensity discharge"
+        },
+        {
+          "label": "Shape",
+          "value": "Rectangular"
+        },
+        {
+          "label": "Lighting colour",
+          "value": "Blue"
+        },
+        {
+          "label": "Positioning",
+          "value": "Mobile"
+        },
+        {
+          "label": "Power",
+          "value": "16 W"
+        },
+        {
+          "label": "Voltage",
+          "value": "24 V"
+        },
+        {
+          "label": "Base type",
+          "value": "T5"
+        },
+        {
+          "label": "IP rating",
+          "value": "IP20"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=vb_xoC74Rf0",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2020/12/KU/KG/RH/3840630/ultra-violet-air-sanitizer-instakil-500x500.jpg",
+          "alt": "Ultra Violet Air Sanitizer Instakil"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2020/12/UM/NS/OT/3840630/ultra-violet-air-sanitizer-instakil-500x500.jpg",
+          "alt": "Ultra Violet Air Sanitizer Instakil ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "battery-cooling-and-heating",
+      "name": "Battery Cooling And Heating",
+      "brand": "Technomax Corporation",
+      "model_number": "BC-1248",
+      "sku": null,
+      "category": "battery-cooling",
+      "product_type": "UPS battery cooling and heating system",
+      "summary": "A direct-terminal battery temperature-management system.",
+      "description": "TMCorp describes this system as direct-terminal cooling for lead-acid batteries, with optional heating for cold climates. The source lists modular battery-bank support, temperature and humidity control, optional communications, and solar-panel operation. Performance and energy-saving claims are source statements and should be validated for the intended installation.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Direct-terminal cooling",
+        "Optional heating",
+        "Modular configuration",
+        "Optional communication port",
+        "Solar-panel operation listed",
+        "Patent application listed by source",
+        "Easy installation listed by source",
+        "Average 16 W for the stated 2 V / 600 Ah configuration",
+        "Operation from a solar panel listed by source",
+        "Input from 12 V DC to 57 V DC without power conditioning (source-listed)",
+        "Source-reported energy-use comparisons require independent verification"
+      ],
+      "applications": [
+        "Telecom",
+        "Solar systems",
+        "Solar street lights",
+        "Server rooms",
+        "Battery-operated vehicles"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 15,000 / unit"
+        },
+        {
+          "label": "Minimum order quantity",
+          "value": "100 units"
+        },
+        {
+          "label": "Battery type",
+          "value": "UPS battery"
+        },
+        {
+          "label": "Nominal voltage",
+          "value": "48 V"
+        },
+        {
+          "label": "Weight",
+          "value": "120 g"
+        },
+        {
+          "label": "Power",
+          "value": "27 W"
+        },
+        {
+          "label": "Technology",
+          "value": "Direct terminal cooling"
+        },
+        {
+          "label": "Voltage range listed",
+          "value": "12 V DC to 48 V DC"
+        },
+        {
+          "label": "MTBF listed",
+          "value": "More than 40,000 hours"
+        },
+        {
+          "label": "Other source-listed features",
+          "value": "Temperature and humidity control; modular design; optional communication; optional battery heating"
+        },
+        {
+          "label": "Condition",
+          "value": "New"
+        },
+        {
+          "label": "Color",
+          "value": "Black"
+        },
+        {
+          "label": "Source-listed average power for 2 V / 600 Ah battery configuration",
+          "value": "16 W"
+        },
+        {
+          "label": "Source-listed input range without power conditioning",
+          "value": "12 V DC to 57 V DC"
+        },
+        {
+          "label": "Source-reported annual energy comparison",
+          "value": "Approximately 2,800 versus 13,140 units per battery set for the stated 2 V cell / 48 V / 600 Ah comparison; methodology and configuration not independently verified"
+        }
+      ],
+      "accessories": [],
+      "manuals": [
+        {
+          "title": "Product video from TMCorp listing",
+          "url": "https://www.youtube.com/watch?v=pXt9EkAIUbE",
+          "type": "Product video"
+        }
+      ],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/DV/GL/MY-3840630/battcool-500x500.jpg",
+          "alt": "Technomax Battery Cooling And Heating system"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2023/2/UZ/VF/DT/3840630/battery-cooler-500x500.jpg",
+          "alt": "Battery Cooling And Heating ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2023/2/FI/JW/JF/3840630/battery-cooler-500x500.jpg",
+          "alt": "Battery Cooling And Heating ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2023/2/AO/RQ/GZ/3840630/battery-cooling-and-heating-500x500.jpg",
+          "alt": "Battery Cooling And Heating ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "digital-home-ups",
+      "name": "Digital Home UPS",
+      "brand": "Technomax Corporation",
+      "model_number": null,
+      "sku": null,
+      "category": "digital-home-ups",
+      "product_type": "Digital home UPS",
+      "summary": "A home backup unit combining computer UPS and domestic inverter functions.",
+      "description": "TMCorp describes the Digital Home UPS as one product combining computer UPS and inverter-style backup for domestic appliances. The source lists a 600 VA capacity and several battery monitoring, charging, and configuration functions. Confirm battery compatibility, load capacity, and current specifications before ordering.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "The source listing states a one-year warranty; confirm applicable terms.",
+      "features": [
+        "Remaining backup-time display",
+        "Battery capacity detection",
+        "Five-step battery charging listed",
+        "20 × 4 LCD and five-key interface",
+        "Vacation mode with presence-simulation function listed by source",
+        "Continuous real-time battery amp-hour integration",
+        "Battery coding between charger stages and discharge cycles",
+        "Settable battery charge equalization",
+        "Battery top-up and replacement alarms",
+        "Battery charge percentage display",
+        "Zero-volt battery charging",
+        "Preset battery type and charging parameters",
+        "Mains and battery load detection",
+        "On-screen maintenance alerts",
+        "AC/DC voltage and charge/discharge current readouts",
+        "Preset overload settings",
+        "On-chip data logging and backup records",
+        "Fail-safe logic and configurable parameters listed by source",
+        "Presettable power and eco modes"
+      ],
+      "applications": [
+        "Home power backup"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 10,500 / unit"
+        },
+        {
+          "label": "Capacity",
+          "value": "600 VA"
+        },
+        {
+          "label": "Usage",
+          "value": "Home"
+        },
+        {
+          "label": "Battery type",
+          "value": "Sealed lead acid"
+        },
+        {
+          "label": "Phase",
+          "value": "Single"
+        },
+        {
+          "label": "Protection",
+          "value": "Overvoltage"
+        },
+        {
+          "label": "Warranty",
+          "value": "1 year"
+        },
+        {
+          "label": "Display",
+          "value": "Digital, 20 × 4 LCD"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://2.imimg.com/data2/DW/SU/MY-3840630/digital-home-ups-500x500.jpg",
+          "alt": "Technomax Digital Home UPS"
+        }
+      ]
+    },
+    {
+      "slug": "programmable-digital-timer",
+      "name": "Programmable Digital Timer",
+      "brand": "Technomax Corporation",
+      "model_number": "FT-07A",
+      "sku": null,
+      "category": "programmable-digital-timer",
+      "product_type": "Programmable digital timer",
+      "summary": "A single-phase timer with a 230 V AC supply and 7 A current rating.",
+      "description": "The TMCorp listing describes digital timers as devices that track time to trigger an action or begin timing after an event. It lists the FT-07A as a 230 V AC, single-phase, automatic timer rated at 7 A.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "Automatic operation",
+        "Single-phase supply",
+        "Digital timing"
+      ],
+      "applications": [
+        "Programmable timing and switching"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 2,500 / unit"
+        },
+        {
+          "label": "Voltage",
+          "value": "230 V AC"
+        },
+        {
+          "label": "Phase",
+          "value": "Single"
+        },
+        {
+          "label": "Automation grade",
+          "value": "Automatic"
+        },
+        {
+          "label": "Frequency",
+          "value": "50 Hz"
+        },
+        {
+          "label": "Material",
+          "value": "MS"
+        },
+        {
+          "label": "Power",
+          "value": "1,600 W"
+        },
+        {
+          "label": "Size",
+          "value": "120 × 80 × 55 mm"
+        },
+        {
+          "label": "Weight",
+          "value": "300 g"
+        },
+        {
+          "label": "Current",
+          "value": "7 A"
+        },
+        {
+          "label": "Country of origin",
+          "value": "Made in India"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2021/1/WI/LA/KL/3840630/programmable-digital-timer-500x500.jpg",
+          "alt": "Technomax Programmable Digital Timer FT-07A"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2021/1/BM/MZ/MH/3840630/programmable-digital-timer-500x500.jpg",
+          "alt": "Programmable Digital Timer ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2021/1/PD/HC/RK/3840630/programmable-digital-timer-500x500.jpg",
+          "alt": "Programmable Digital Timer ? additional TMCorp product view"
+        },
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2021/1/RK/AR/WO/3840630/programmable-digital-timer-500x500.jpg",
+          "alt": "Programmable Digital Timer ? additional TMCorp product view"
+        }
+      ]
+    },
+    {
+      "slug": "air-ionizer",
+      "name": "Air Ionizer",
+      "brand": "Ionex",
+      "model_number": null,
+      "sku": null,
+      "category": "ionizers",
+      "product_type": "Indoor air ionizer",
+      "summary": "An indoor air ionizer listed for spaces up to 250 square feet.",
+      "description": "TMCorp lists the Ionex air ionizer for indoor use in areas up to 250 square feet and states that it generates more than two million negative ions. This source statement is not a guarantee of air-cleaning or health outcomes; review independent evidence and applicable safety guidance.",
+      "price": null,
+      "availability": "quote_only",
+      "purchase_mode": "quote",
+      "warranty": "",
+      "features": [
+        "230 V AC input",
+        "Indoor use listed up to 250 sq. ft."
+      ],
+      "applications": [
+        "Indoor spaces up to 250 square feet (source-listed)"
+      ],
+      "specifications": [
+        {
+          "label": "Indicative source price",
+          "value": "INR 5,600 / piece"
+        },
+        {
+          "label": "Machine type",
+          "value": "Air ionizer"
+        },
+        {
+          "label": "Input voltage",
+          "value": "230 V AC"
+        },
+        {
+          "label": "Make",
+          "value": "Technomax"
+        },
+        {
+          "label": "Production capacity (source)",
+          "value": "5,000"
+        },
+        {
+          "label": "Packaging (source)",
+          "value": "Individual units; 24 units per wholesale box"
+        }
+      ],
+      "accessories": [],
+      "manuals": [],
+      "faqs": [],
+      "images": [
+        {
+          "url": "https://5.imimg.com/data5/SELLER/Default/2021/5/KM/ZC/OG/3840630/ionizer2-500x500.jpg",
+          "alt": "Ionex Air Ionizer"
+        }
+      ]
+    }
+  ]
+}

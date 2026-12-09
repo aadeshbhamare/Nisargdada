@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Request a Quote — Technomax Corporation{% endblock %}
+{% block content %}
+<section class="form-layout quote-request-layout">
+  <div class="form-intro"><p class="eyebrow"><span class="eyebrow-line"></span> A GOOD PLACE TO START</p><h1>Tell us what<br>you’re <em>planning.</em></h1><p>Share your equipment requirements and preferred way to hear from us. Your enquiry is saved for follow-up; no quote or availability is confirmed until our team contacts you.</p><div class="form-aside"><span class="note-mark">✳</span><span>One chair. A new room.<br>Or a whole new practice.</span></div><a class="quote-list-link" href="{{ url_for('quote_cart') }}">Review your quote list{% if quote_count %} ({{ quote_count }}){% endif %} <span aria-hidden="true">↗</span></a></div>
+  <form class="form-card quote-request-form" method="post" action="{{ url_for('request_quote') }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <div class="form-card-heading"><span>01 — YOUR DETAILS</span><span>* Required fields</span></div>
+    <div class="field-grid">
+      <label>Full name *<input name="name" autocomplete="name" required maxlength="160" value="{{ form_data.get('name', '') }}" placeholder="Your name"></label>
+      <label>Company / clinic name<input name="organisation" autocomplete="organization" maxlength="160" value="{{ form_data.get('organisation', '') }}" placeholder="Practice or organisation"></label>
+      <label>Work email *<input name="email" type="email" autocomplete="email" required maxlength="160" value="{{ form_data.get('email', '') }}" placeholder="you@practice.com"></label>
+      <label>Phone *<input name="phone" type="tel" autocomplete="tel" required maxlength="40" value="{{ form_data.get('phone', '') }}" placeholder="+91 00000 00000"></label>
+      <label>City<input name="city" autocomplete="address-level2" maxlength="100" value="{{ form_data.get('city', '') }}" placeholder="City"></label>
+      <label>State<input name="state" autocomplete="address-level1" maxlength="100" value="{{ form_data.get('state', '') }}" placeholder="State"></label>
+      <label>Preferred contact method *<select name="preferred_contact" required>{% for method in preferred_contact_methods %}<option value="{{ method }}" {% if form_data.get('preferred_contact', 'Email') == method %}selected{% endif %}>{{ method }}</option>{% endfor %}</select></label>
+    </div>
+
+    <div class="quote-form-products">
+      <div class="form-card-heading"><span>02 — EQUIPMENT REQUIREMENTS</span><span>Up to 20 products</span></div>
+      {% if request_items %}
+        <div class="quote-request-items">
+          {% for item in request_items %}
+          <div class="quote-request-item">
+            <input type="hidden" name="item_slug" value="{{ item.slug }}">
+            <strong>{{ item.name }}</strong>
+            <label>Model for {{ item.name }}<input name="item_model" maxlength="80" value="{{ item.model }}" placeholder="Model, if known"></label>
+            <label>Quantity for {{ item.name }}<input name="item_quantity" type="number" min="1" max="500" required value="{{ item.quantity }}"></label>
+          </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+      <div class="quote-additional-item">
+        <label>{% if request_items %}Add another product (optional){% else %}Product (optional){% endif %}
+          <select name="product_slug">
+            <option value="">General enquiry / no specific product</option>
+            {% for product in products %}<option value="{{ product.slug }}" {% if form_data.get('product_slug') == product.slug %}selected{% endif %}>{{ product.name }}</option>{% endfor %}
+          </select>
+        </label>
+        <label>Other equipment (if not listed)<input name="other_product" maxlength="160" value="{{ form_data.get('other_product', '') }}" placeholder="Equipment or solution"></label>
+        <label>Model<input name="model" maxlength="80" value="{{ form_data.get('model', '') }}" placeholder="Model, if known"></label>
+        <label>Quantity<input name="quantity" type="number" min="1" max="500" value="{{ form_data.get('quantity', '1') }}"></label>
+      </div>
+      <p class="quote-form-hint">To request several products, add them to your quote list from the catalogue, then return here.</p>
+    </div>
+
+    <label class="quote-message-field">Message<textarea name="message" rows="4" maxlength="2000" placeholder="Tell us about your room plans, intended use, timing, or questions…">{{ form_data.get('message', '') }}</textarea></label>
+    <p class="privacy-note">We’ll use these details to respond to this enquiry. The request is stored in this website’s database and is available through the password-protected admin area. Email confirmation is sent only when mail settings are configured.</p>
+    <button class="button button-dark" type="submit">Submit quote enquiry <span>↗</span></button>
+  </form>
+</section>
+{% endblock %}

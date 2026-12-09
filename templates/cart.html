@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Shopping Cart — Technomax Corporation{% endblock %}
+{% block content %}
+<section class="page-hero page-hero-compact cart-hero"><p class="eyebrow"><span class="eyebrow-line"></span> YOUR SELECTION</p><h1>Your cart.</h1><p>Review direct-purchase equipment, confirm delivery details, and pay securely through Razorpay when configured.</p></section>
+<section class="cart-page">
+  {% if products %}
+  <div class="cart-items">
+    {% for product in products %}
+    <article class="cart-item">
+      {% if not product.unavailable %}<a class="cart-item-image" href="{{ url_for('product_detail', slug=product.slug) }}"><img src="{{ product.image }}" alt="{{ product.image_alt }}" loading="lazy" decoding="async"></a>{% else %}<div class="cart-item-image cart-item-image--missing"><span>Unavailable</span></div>{% endif %}
+      <div class="cart-item-main">
+        {% if not product.unavailable %}<a class="cart-item-name" href="{{ url_for('product_detail', slug=product.slug) }}">{{ product.name }}</a>{% else %}<strong class="cart-item-name">{{ product.slug }}</strong>{% endif %}
+        <span>{{ product.brand or "Brand details pending verification" }}</span>
+        {% if product.unavailable %}<span class="ui-badge ui-badge--error">No longer available</span>{% else %}<span class="ui-badge ui-badge--status">{{ product.availability_label }}</span>{% endif %}
+        {% if product.price is not none %}<strong class="cart-item-price">{{ product.price|inr }}</strong>{% else %}<strong class="cart-item-price">Request a quote</strong>{% endif %}
+      </div>
+      <div class="cart-item-controls">
+        {% if not product.unavailable %}<form method="post" action="{{ url_for('update_cart', slug=product.slug) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><input type="hidden" name="action" value="update"><label>Quantity<input type="number" min="1" max="100" name="quantity" value="{{ product.quantity }}" aria-label="Quantity for {{ product.name }}"></label><button class="cart-update" type="submit">Update</button></form>
+        {% else %}<span>Quantity: {{ product.quantity }}</span>{% endif %}
+        <form method="post" action="{{ url_for('update_cart', slug=product.slug) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><input type="hidden" name="action" value="remove"><button class="cart-remove" type="submit">Remove</button></form>
+      </div>
+      <div class="cart-item-total">{% if not product.unavailable and product.price is not none %}{{ product.line_total|inr }}{% else %}—{% endif %}</div>
+    </article>
+    {% endfor %}
+  </div>
+  <aside class="cart-summary"><p class="eyebrow">ORDER SUMMARY</p>
+    {% if totals %}
+    <div><span>Subtotal</span><strong>{{ totals.subtotal|inr }}</strong></div>
+    {% if totals.discount %}<div><span>Discount{% if totals.coupon %} · {{ totals.coupon.code }}{% endif %}</span><strong>−{{ totals.discount|inr }}</strong></div>{% endif %}
+    <div><span>Shipping</span><strong>{{ totals.shipping|inr }}</strong></div><div><span>Tax</span><strong>{{ totals.tax|inr }}</strong></div>
+    <div class="cart-total"><span>Total · INR</span><strong>{{ totals.total|inr }}</strong></div>
+    {% else %}<div><span>Available items subtotal</span><strong>{{ total|inr }}</strong></div>{% endif %}
+    {% if pricing_error %}<p class="error-state">{{ pricing_error }}</p>{% endif %}
+    <form class="coupon-form" method="post" action="{{ url_for('apply_coupon') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><label for="coupon-code">Coupon code</label><div><input id="coupon-code" name="code" maxlength="40" value="{{ coupon_code or '' }}" placeholder="Enter code" {% if not totals %}disabled{% endif %}><button class="button button-light" type="submit" {% if not totals %}disabled{% endif %}>Apply</button></div></form>
+    {% if coupon_code %}<form method="post" action="{{ url_for('apply_coupon') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><input type="hidden" name="action" value="remove"><button class="cart-remove" type="submit">Remove coupon</button></form>{% endif %}
+    <p>Stock is confirmed when an order is accepted. Shipping and tax use the store’s configured rates.</p>
+    {% if totals %}<a class="button button-dark" href="{{ url_for('checkout') }}">Continue to checkout <span>↗</span></a>{% else %}<button class="button button-dark" type="button" disabled>Checkout unavailable</button>{% endif %}
+    <a class="cart-quote-link" href="{{ url_for('catalog') }}">Continue browsing <span>→</span></a><a href="{{ url_for('request_quote') }}" class="cart-quote-link">Prefer a quote? Start a request <span>→</span></a>
+  </aside>
+  {% else %}
+  <div class="empty-state cart-empty"><span aria-hidden="true">＋</span><h2>Your cart is ready when you are.</h2><p>Add a direct-purchase product to review shipping, tax, and payment options.</p><a class="button button-dark" href="{{ url_for('catalog') }}">Explore products <span>↗</span></a></div>
+  {% endif %}
+</section>
+{% endblock %}

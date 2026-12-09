@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Services &amp; Support — Technomax Corporation{% endblock %}
+{% block content %}
+<section class="service-hub-hero">
+  <div class="service-hub-copy"><p class="eyebrow"><span class="eyebrow-line"></span> TECHNOMAX · SERVICE &amp; SUPPORT</p><h1>Installation, repair<br>&amp; <em>technical support.</em></h1><p>The company profile lists installation, training, on-site support, and after-sales service. Choose a request type to share equipment details with the team.</p><div class="service-hub-actions"><a class="button button-dark" href="{{ url_for('service_page', service_type='repair') }}">Request equipment repair <span>↗</span></a><a class="text-link" href="{{ url_for('service_page', service_type='technical-support') }}">Get technical support →</a></div><span class="service-disclaimer">Submitting a request creates a ticket for review; scope, coverage, and timing must be confirmed.</span></div>
+  <div class="service-hub-visual"><img src="{{ service_pages['repair'].image }}" alt="{{ service_pages['repair'].image_alt }}" fetchpriority="high" decoding="async"><div class="service-image-caption"><span>TM CORP PRODUCT LISTING · RVG REPAIR</span><strong>Service request<br>details, clearly.</strong></div></div>
+</section>
+<section class="service-hub-intro"><p class="eyebrow">SERVICE REQUESTS</p><h2>Choose the support<br>that fits your <em>next step.</em></h2><p>The source profile lists installation, training, on-site support, and after-sales support. Service terms and availability are confirmed for each enquiry.</p></section>
+<section class="service-card-grid" aria-label="Service options">
+  {% for slug, service in service_pages.items() %}
+  <article class="service-detail-card">
+    <a class="service-detail-card__image" href="{{ url_for('service_page', service_type=slug) }}"><img src="{{ service.image }}" alt="{{ service.image_alt }}" loading="lazy" decoding="async"><span>{{ "%02d"|format(loop.index) }}</span></a>
+    <div class="service-detail-card__body"><p class="eyebrow">{{ service.eyebrow }}</p><h2>{{ service.label }}</h2><p>{{ service.description }}</p><a class="text-link" href="{{ url_for('service_page', service_type=slug) }}">Explore {{ service.label|lower }} <span aria-hidden="true">↗</span></a></div>
+  </article>
+  {% endfor %}
+</section>
+<section class="service-process">
+  <p class="eyebrow"><span class="eyebrow-line"></span> A CLEARER WAY TO START</p><h2>From first details<br>to <em>next steps.</em></h2>
+  <div class="service-process-grid"><article><span>01</span><h3>Tell us what you need</h3><p>Choose a service and provide equipment, contact, and location details.</p></article><article><span>02</span><h3>Receive a ticket reference</h3><p>Your request is saved with a unique ID for follow-up.</p></article><article><span>03</span><h3>Confirm the next step</h3><p>Technomax reviews the request and confirms service availability and scope.</p></article></div>
+</section>
+<section class="service-hub-faq">
+  <div><p class="eyebrow">BEFORE YOU SUBMIT</p><h2>Useful things<br>to <em>know.</em></h2><p>For immediate safety concerns, follow the equipment manufacturer’s safety instructions and your local emergency procedures.</p></div>
+  <div class="service-faq-list"><details><summary>Does submitting a request book a technician?</summary><p>No. It creates a ticket for review. Service coverage, appointment availability, and any fees are confirmed separately.</p></details><details><summary>Can I track a request online?</summary><p>The ticket reference confirms that the request was saved. For updates, contact the service team using your reference.</p></details><details><summary>Should I include patient information?</summary><p>No. Describe the equipment issue without including patient names, records, images, or other protected health information.</p></details></div>
+</section>
+<section class="closing-cta service-hub-cta"><p class="eyebrow eyebrow-light">READY WHEN YOU ARE</p><h2>Start with the<br>details that <em>matter.</em></h2><p>Choose a service path and submit a request for review.</p><div class="closing-actions"><a class="button button-accent" href="{{ url_for('service_page', service_type='technical-support') }}">Get technical support <span>↗</span></a><a class="button button-outline" href="{{ url_for('service_page', service_type='repair') }}">Request a repair <span>→</span></a></div></section>
+{% endblock %}

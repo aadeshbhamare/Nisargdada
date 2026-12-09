@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}{{ company_page.title|replace(company.name, '')|trim }} | {{ company.name }}{% endblock %}
+{% block content %}
+{% from "components.html" import breadcrumb, product_card with context %}
+{{ breadcrumb([("Home", url_for("home")), (company_page.title, none)]) }}
+<section class="tmcorp-page-hero">
+  <div class="tmcorp-page-hero__copy">
+    <p class="eyebrow"><span class="eyebrow-line"></span> {{ company_page.eyebrow }}</p>
+    <h1>{{ company_page.heading|safe }}</h1>
+    <p>{{ company_page.intro }}</p>
+    <div class="hero-actions"><a class="button button-dark" href="{{ url_for('request_quote') }}">Request a quotation <span aria-hidden="true">↗</span></a><a class="text-link" href="{{ url_for('contact') }}">Contact the team <span aria-hidden="true">→</span></a></div>
+  </div>
+  <div class="tmcorp-page-hero__art">
+    {% if hero_product %}<img src="{{ hero_product.image }}" alt="{{ hero_product.image_alt }}" loading="eager" decoding="async">{% else %}<img src="{{ url_for('static', filename='assets/technomax-logo.png') }}" alt="{{ company.name }}" loading="eager" decoding="async">{% endif %}
+    <span>TM CORP PRODUCT IMAGE · {{ company.location|upper }}</span>
+  </div>
+</section>
+
+{% if page_key == "about" %}
+<section class="tmcorp-facts section-pad">
+  <div class="section-heading"><div><p class="eyebrow">COMPANY FACTSHEET</p><h2>Published company<br>information.</h2></div><p class="section-heading-note">Facts below are transcribed from the public company profile and factsheet.</p></div>
+  <dl class="tmcorp-fact-grid">
+    <div><dt>Established</dt><dd>{{ company.established }}</dd></div><div><dt>Location</dt><dd>{{ company.location }}</dd></div>
+    <div><dt>Business structure</dt><dd>{{ company.legal_status }}</dd></div><div><dt>Contact person</dt><dd>{{ company.contact_person }}</dd></div>
+    <div><dt>Nature of business</dt><dd>{{ company.nature_of_business }}</dd></div><div><dt>Team size listed</dt><dd>{{ company.employee_count }}</dd></div>
+    <div><dt>Premises listed</dt><dd>{{ company.premises }}</dd></div><div><dt>GSTIN</dt><dd>{{ company.gst_number }}</dd></div>
+    <div><dt>Annual turnover listed</dt><dd>{{ company.annual_turnover }}</dd></div><div><dt>IEC listed</dt><dd>{{ company.iec }}</dd></div>
+  </dl>
+</section>
+{% endif %}
+
+{% if page_key in ("about", "infrastructure", "quality") %}
+<section class="tmcorp-editorial section-pad">
+  <div class="section-heading"><div><p class="eyebrow">{{ company_page.eyebrow }}</p><h2>{{ company_page.title }}<br><em>as published.</em></h2></div></div>
+  <div class="tmcorp-editorial__content">{% for section in company_page.sections %}<article><span>{{ "%02d"|format(loop.index) }}</span><p>{{ section }}</p></article>{% endfor %}</div>
+  {% if page_key == "about" %}<aside class="tmcorp-source-note">Other company metrics shown on the source profile are presented as company-reported claims and are not independently verified here.</aside>{% endif %}
+</section>
+{% endif %}
+
+{% if page_key == "clientele" %}
+<section class="tmcorp-clientele section-pad">
+  <div class="section-heading"><div><p class="eyebrow">CLIENTELE NAMED ON THE SOURCE SITE</p><h2>Organizations listed<br>by Technomax.</h2></div><p class="section-heading-note">These are source-site references, not independent endorsements. Quotations are shown only where the source page included a quote.</p></div>
+  <div class="tmcorp-clientele-grid">{% for item in company.clientele %}<article><span>{{ "%02d"|format(loop.index) }}</span><h2>{{ item.name }}</h2>{% if item.quote %}<blockquote>“{{ item.quote }}”</blockquote>{% else %}<p>No accompanying quotation on the source page.</p>{% endif %}</article>{% endfor %}</div>
+  <div class="section-heading tmcorp-reviews-heading"><div><p class="eyebrow">PUBLIC CUSTOMER REVIEWS</p><h2>Reviews listed<br>on the source site.</h2></div></div>
+  <div class="testimonials-grid">{% for review in company.reviews %}<blockquote><span aria-hidden="true">“</span><p>{{ review.quote }}</p><footer><strong>{{ review.author }}</strong><span>{{ review.product }} · {{ review.location }}</span><span>{{ review.date }}</span></footer></blockquote>{% endfor %}</div>
+</section>
+{% endif %}
+
+{% if page_key == "gallery" %}
+<section class="tmcorp-gallery section-pad">
+  <div class="section-heading"><div><p class="eyebrow">TM CORP PRODUCT IMAGES</p><h2>Published products,<br>in detail.</h2></div><p class="section-heading-note">Images are drawn from original product listings. Select any item for its available specifications and enquiry details.</p></div>
+  <div class="tmcorp-gallery-grid">{% for product in products %}{% for image in product.images %}<a class="tmcorp-gallery-item" data-gallery-image href="{{ url_for('product_detail', slug=product.slug) }}"><span class="tmcorp-gallery-item__image"><img src="{{ image.image_url }}" alt="{{ image.alt_text }}" loading="lazy" decoding="async"></span><span class="tmcorp-gallery-item__caption"><strong>{{ product.name }}</strong><small>Product image {{ loop.index }} of {{ product.images|length }} · {{ product.category }}</small></span><span class="tmcorp-gallery-item__arrow" aria-hidden="true">↗</span></a>{% endfor %}{% endfor %}</div>
+</section>
+{% endif %}
+
+{% if page_key == "resources" %}
+<section class="tmcorp-resources section-pad" id="brochure">
+  <div class="section-heading"><div><p class="eyebrow">CORPORATE PUBLICATIONS &amp; MEDIA</p><h2>Resources from<br>Technomax.</h2></div><p class="section-heading-note">Links open original third-party publications; no unverified download files are represented as official brochures.</p></div>
+  <div class="resource-grid">{% for resource in company.resources %}<article class="resource-card{% if loop.first %} resource-card-feature{% endif %}" id="{{ 'brochure' if resource.type == 'Corporate brochure' else 'presentation' if resource.type == 'Corporate presentation' else 'video' }}"><span class="resource-index">{{ "%02d"|format(loop.index) }} / {{ resource.type|upper }}</span><span class="resource-icon" aria-hidden="true">{% if resource.type == "Company video" %}▷{% else %}↗{% endif %}</span><h3>{{ resource.title }}</h3><p>Published via {{ "YouTube" if "youtube.com" in resource.url else "SlideShare" }}. External service availability and content are controlled by the publisher.</p><a class="resource-link" href="{{ resource.url }}" target="_blank" rel="noopener noreferrer">Open original resource <i>↗</i></a></article>{% endfor %}</div>
+  <div class="tmcorp-document-note"><p class="eyebrow">PRODUCT DOCUMENTATION</p><h2>Product manuals &amp; brochures</h2><p>No direct downloadable product brochure links were available on the inspected listing pages. Product pages retain links to the original TMCorp listing where available.</p><a class="text-link" href="{{ url_for('catalog') }}">Browse product documentation links <span>↗</span></a></div>
+</section>
+{% endif %}
+
+<section class="tmcorp-contact-strip">
+  <div><p class="eyebrow eyebrow-light">CONTACT TECHNOMAX CORPORATION</p><h2>Based in {{ company.location }}.</h2><p>{{ company.address }}<br><a href="tel:{{ company.phone }}">{{ company.phone }}</a></p></div>
+  <a class="button button-accent" href="{{ url_for('contact') }}">Contact the team <span aria-hidden="true">↗</span></a>
+</section>
+{% endblock %}

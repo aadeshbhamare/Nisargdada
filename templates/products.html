@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}{% if selected_category %}{{ selected_category.name }}{% else %}Product Catalogue{% endif %} — Technomax Corporation{% endblock %}
+{% block content %}
+{% from "components.html" import product_card, catalog_filter_form with context %}
+<section class="page-hero page-hero-compact catalog-hero">
+  <nav class="ui-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{{ url_for('home') }}">Home</a><span class="ui-breadcrumbs__separator" aria-hidden="true">/</span></li><li>{% if selected_category %}<a href="{{ url_for('catalog') }}">Equipment</a><span class="ui-breadcrumbs__separator" aria-hidden="true">/</span></li><li><span aria-current="page">{{ selected_category.name }}</span>{% else %}<span aria-current="page">Equipment</span>{% endif %}</li></ol></nav>
+  <p class="eyebrow"><span class="eyebrow-line"></span> THE COLLECTION</p>
+  {% if selected_category %}<h1>{{ selected_category.name }}<br><em>products.</em></h1>{% else %}<h1>Explore the<br><em>product range.</em></h1>{% endif %}
+  <p>{% if selected_category %}{{ selected_category.intro }}{% else %}Explore all {{ categories|length }} published categories and {{ catalog_total_count }} source-listed products from Technomax Corporation. Confirm current specifications, availability, and pricing with the team.{% endif %}</p>
+  {% if selected_category and selected_category.source_url %}<a class="catalog-source-link" href="{{ selected_category.source_url }}" target="_blank" rel="noopener noreferrer">View original TMCorp category <span aria-hidden="true">↗</span></a>{% endif %}
+</section>
+<section class="catalog-experience">
+  <aside class="catalog-sidebar" aria-label="Product filters">
+    <div class="catalog-sidebar-heading"><span>REFINE YOUR SEARCH</span><span class="filter-count">{{ result_count }} results</span></div>
+    {{ catalog_filter_form(categories, brands, product_types, availability_options, unbranded_count, filters, "desktop") }}
+  </aside>
+  <div class="catalog-main">
+    <form class="catalog-toolbar" method="get" action="{{ url_for('catalog_category', category_slug=filters.category) if filters.category else url_for('catalog') }}">
+      {% for key in ["category","brand","availability","product_type","purchase_mode","min_price","max_price"] %}<input type="hidden" name="{{ key }}" value="{{ filters[key] }}">{% endfor %}
+      <label class="catalog-toolbar-search"><span aria-hidden="true">⌕</span><input type="search" name="q" value="{{ filters.q }}" placeholder="Search products, brand, or SKU" aria-label="Search products"></label>
+      <label class="catalog-sort">Sort by<select name="sort">
+        <option value="featured" {% if filters.sort == "featured" %}selected{% endif %}>Featured</option>
+        <option value="newest" {% if filters.sort == "newest" %}selected{% endif %}>Recently added</option>
+        <option value="name_asc" {% if filters.sort == "name_asc" %}selected{% endif %}>Name: A to Z</option>
+        <option value="price_asc" {% if filters.sort == "price_asc" %}selected{% endif %}>Price: low to high</option>
+        <option value="price_desc" {% if filters.sort == "price_desc" %}selected{% endif %}>Price: high to low</option>
+      </select></label>
+      <button class="catalog-mobile-filter" type="button" data-open-dialog="catalog-filter-drawer" aria-haspopup="dialog"><span aria-hidden="true">☷</span> Filters</button>
+      <div class="catalog-view-switch" role="group" aria-label="Product layout">
+        <button type="submit" name="view" value="grid" class="{% if filters.view == 'grid' %}is-active{% endif %}" aria-label="Grid view" aria-pressed="{{ 'true' if filters.view == 'grid' else 'false' }}"><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="2" y="2" width="6" height="6" rx="1"></rect><rect x="12" y="2" width="6" height="6" rx="1"></rect><rect x="2" y="12" width="6" height="6" rx="1"></rect><rect x="12" y="12" width="6" height="6" rx="1"></rect></svg></button>
+        <button type="submit" name="view" value="list" class="{% if filters.view == 'list' %}is-active{% endif %}" aria-label="List view" aria-pressed="{{ 'true' if filters.view == 'list' else 'false' }}"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M7 4h11M7 10h11M7 16h11"></path><circle cx="3" cy="4" r=".7"></circle><circle cx="3" cy="10" r=".7"></circle><circle cx="3" cy="16" r=".7"></circle></svg></button>
+      </div>
+      <button class="catalog-apply-sort" type="submit">Update</button>
+    </form>
+
+    <dialog class="ui-modal filter-drawer" id="catalog-filter-drawer" aria-labelledby="filter-drawer-title">
+      <div class="filter-drawer-header"><div><span class="eyebrow">CATALOG</span><h2 id="filter-drawer-title">Refine your search</h2></div><button class="icon-button" type="button" data-close-dialog aria-label="Close filters">×</button></div>
+      {{ catalog_filter_form(categories, brands, product_types, availability_options, unbranded_count, filters, "mobile") }}
+    </dialog>
+
+    <div class="catalog-results-heading"><div><span>{{ result_count }} product{% if result_count != 1 %}s{% endif %}</span><small>Source listings · confirm current details with Technomax</small></div><span>Page {{ page }} of {{ pages }}</span></div>
+    {% if products %}
+      <div class="catalog-grid catalog-grid--{{ filters.view }}" data-view="{{ filters.view }}">
+        {% for product in products %}{{ product_card(product, false, true) }}{% endfor %}
+      </div>
+      {% if pages > 1 %}
+      <nav class="catalog-pagination" aria-label="Catalog pages">
+        {% if page > 1 %}<a class="pagination-button" href="{% if filters.category %}{{ url_for('catalog_category', category_slug=filters.category, page=page-1, brand=filters.brand, availability=filters.availability, product_type=filters.product_type, purchase_mode=filters.purchase_mode, q=filters.q, min_price=filters.min_price, max_price=filters.max_price, sort=filters.sort, view=filters.view) }}{% else %}{{ url_for('catalog', page=page-1, **filters) }}{% endif %}" aria-label="Previous page">← Previous</a>{% else %}<span class="pagination-button is-disabled">← Previous</span>{% endif %}
+        <div class="pagination-pages">{% for page_number in range(1, pages + 1) %}<a class="{% if page_number == page %}is-current{% endif %}" href="{% if filters.category %}{{ url_for('catalog_category', category_slug=filters.category, page=page_number, brand=filters.brand, availability=filters.availability, product_type=filters.product_type, purchase_mode=filters.purchase_mode, q=filters.q, min_price=filters.min_price, max_price=filters.max_price, sort=filters.sort, view=filters.view) }}{% else %}{{ url_for('catalog', page=page_number, **filters) }}{% endif %}" {% if page_number == page %}aria-current="page"{% endif %}>{{ page_number }}</a>{% endfor %}</div>
+        {% if page < pages %}<a class="pagination-button" href="{% if filters.category %}{{ url_for('catalog_category', category_slug=filters.category, page=page+1, brand=filters.brand, availability=filters.availability, product_type=filters.product_type, purchase_mode=filters.purchase_mode, q=filters.q, min_price=filters.min_price, max_price=filters.max_price, sort=filters.sort, view=filters.view) }}{% else %}{{ url_for('catalog', page=page+1, **filters) }}{% endif %}" aria-label="Next page">Next →</a>{% else %}<span class="pagination-button is-disabled">Next →</span>{% endif %}
+      </nav>
+      {% endif %}
+    {% else %}
+      <div class="empty-state"><span aria-hidden="true">⌕</span><h2>No products match those filters.</h2><p>Try another category, filter, or search term.</p><a class="text-link" href="{{ url_for('catalog') }}">Clear filters <span>→</span></a></div>
+    {% endif %}
+  </div>
+</section>
+<section class="catalog-cta"><p class="eyebrow eyebrow-light">LOOKING FOR SOMETHING ELSE?</p><h2>Let’s find the<br><em>right fit together.</em></h2><a href="{{ url_for('request_quote') }}" class="button button-accent">Tell us what you need <span>↗</span></a></section>
+{% endblock %}

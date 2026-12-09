@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071827">
+  <meta name="description" content="{{ page_description|default('Explore dental and medical equipment, vein finders, RVG repair, and technical support from Technomax Corporation, Pune.', true) }}">
+  <meta name="robots" content="{{ robots_meta|default('index,follow') }}">
+  <link rel="canonical" href="{{ seo_canonical_url|default(request.base_url) }}">
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='assets/technomax-logo.png', v=asset_version) }}">
+  {% if structured_data %}<script type="application/ld+json">{{ structured_data|tojson }}</script>{% endif %}
+  <title>{% block title %}{{ public_settings.get('site_name', company.name) }} — Dental, Medical &amp; Power Solutions{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css', v=asset_version) }}">
+  <script defer src="{{ url_for('static', filename='site.js', v=asset_version) }}"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  {% set admin_workspace = request.path == '/admin' or request.path.startswith('/admin/') %}
+  {% if not admin_workspace %}<div class="announcement"><span>Technomax Corporation · Dental, medical &amp; power solutions since 1996</span><a href="{{ url_for('support') }}">Need service support? <span aria-hidden="true">↗</span></a></div>{% endif %}
+  {% from "components.html" import ui_button %}
+  <header class="site-header{% if admin_workspace %} admin-shell-header{% endif %}">
+    <a class="brand" href="{{ url_for('admin_dashboard') if admin_workspace and session.get('admin_user_id') else url_for('admin_login') if admin_workspace else url_for('home') }}" aria-label="{{ 'Technomax Corporation admin dashboard' if admin_workspace else 'Technomax Corporation home' }}"><img class="brand-logo" src="{{ url_for('static', filename='assets/technomax-logo.png', v=asset_version) }}" alt=""><span class="brand-word">TECHNOMAX<small>{{ "ADMIN CONSOLE" if admin_workspace else "CORPORATION · PUNE" }}</small></span></a>
+    {% if not admin_workspace or session.get('admin_user_id') %}<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="{{ 'Open admin navigation' if admin_workspace else 'Open navigation' }}"><span></span><span></span></button>{% endif %}
+    {% if admin_workspace %}
+    {% if session.get('admin_user_id') %}
+    <nav id="primary-nav" class="primary-nav admin-primary-nav" aria-label="Admin navigation">
+      <a href="{{ url_for('admin_dashboard') }}" {% if request.endpoint == 'admin_dashboard' %}aria-current="page"{% endif %}>Overview</a>
+      <a href="{{ url_for('admin_quotes') }}" {% if request.endpoint in ('admin_quotes', 'admin_quote_detail') %}aria-current="page"{% endif %}>Quotes</a>
+      <a href="{{ url_for('admin_service_tickets') }}" {% if request.endpoint in ('admin_service_tickets', 'admin_service_ticket') %}aria-current="page"{% endif %}>Service tickets</a>
+      <a href="{{ url_for('admin_dashboard') }}#admin-order-list" {% if request.endpoint == 'admin_order_detail' %}aria-current="location"{% endif %}>Orders</a>
+      <a href="{{ url_for('admin_products') }}" {% if request.endpoint == 'admin_products' %}aria-current="page"{% endif %}>Products</a>
+      <a href="{{ url_for('admin_coupons') }}" {% if request.endpoint == 'admin_coupons' %}aria-current="page"{% endif %}>Coupons</a>
+    </nav>
+    {% endif %}
+    <div class="admin-shell-actions">
+      <a class="button button-light" href="{{ url_for('home') }}">View storefront</a>
+      {% if session.get('admin_user_id') %}<form method="post" action="{{ url_for('admin_logout') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button class="button button-light" type="submit">Sign out</button></form>{% endif %}
+    </div>
+    {% else %}
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <div class="nav-item nav-item--mega">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="equipment-mega-menu">Equipment <span class="nav-chevron" aria-hidden="true">⌄</span></button>
+        <div class="mega-menu" id="equipment-mega-menu" hidden>
+          <div class="mega-menu__intro"><span class="eyebrow">TECHNOMAX PRODUCT RANGE</span><h2>Equipment for<br><em>care &amp; industry.</em></h2><p>Explore products from Technomax Corporation's published catalogue.</p><a class="mega-menu__all" href="{{ url_for('catalog') }}">Explore all products <span aria-hidden="true">↗</span></a></div>
+          <div class="mega-menu__links"><span class="mega-menu__label">PRODUCT CATEGORIES</span>{% for category in catalog_categories[:7] %}<a href="{{ url_for('catalog_category', category_slug=category.slug) }}">{{ category.name }} <span>↗</span></a>{% endfor %}</div>
+          <div class="mega-menu__links"><span class="mega-menu__label">MORE CATEGORIES</span>{% for category in catalog_categories[7:] %}<a href="{{ url_for('catalog_category', category_slug=category.slug) }}">{{ category.name }} <span>↗</span></a>{% endfor %}<a href="{{ url_for('resources') }}">Company resources <span>↗</span></a></div>
+          <div class="mega-menu__feature"><span class="mega-menu__label">PERSONAL GUIDANCE</span><strong>Need product<br>information?</strong><p>Share your requirements with our Pune team.</p><a href="{{ url_for('request_quote') }}">Request a quotation <span>↗</span></a></div>
+        </div>
+      </div>
+      <a href="{{ url_for('services') }}">Services</a>
+      <a href="{{ url_for('resources') }}">Resources</a>
+      <a href="{{ url_for('about') }}">About</a>
+      <a href="{{ url_for('contact') }}">Contact</a>
+      <form class="header-search" method="get" action="{{ url_for('catalog') }}" role="search">
+        <label for="site-search" class="visually-hidden">Search equipment</label>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        <input id="site-search" name="q" type="search" placeholder="Search products">
+      </form>
+    </nav>
+    <div class="header-actions">
+      <a class="header-icon-link" href="{{ url_for('account') }}" aria-label="My account" title="My account">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.3"></circle><path d="M5.2 20c.7-3.1 3.2-5 6.8-5s6.1 1.9 6.8 5"></path></svg>
+      </a>
+      <a class="header-icon-link quote-cart-header" href="{{ url_for('quote_cart') }}" aria-label="Quote list, {{ quote_count }} items" title="Quote list">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4h13v16H7zM4 7v14h13M10 9h7M10 13h7M10 17h4"></path></svg><span class="cart-count" aria-hidden="true">{{ quote_count }}</span>
+      </a>
+      <a class="header-icon-link cart-link" href="{{ url_for('cart') }}" data-open-dialog="cart-drawer" aria-label="Shopping cart, {{ cart_count }} items" title="Shopping cart">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 2-1.6L21 8H6"></path><circle cx="9.5" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg><span class="cart-count" aria-hidden="true">{{ cart_count }}</span>
+      </a>
+    </div>
+    {{ ui_button("Request a quote", url_for('request_quote'), "primary", "↗", "sm", class_name="header-cta") }}
+    {% endif %}
+  </header>
+  <dialog id="cart-drawer" class="ui-modal cart-drawer-dialog" aria-labelledby="cart-drawer-title">
+    <div class="ui-modal__header"><div><p class="eyebrow">YOUR SELECTION</p><h2 id="cart-drawer-title">Shopping cart <span>({{ cart_count }})</span></h2></div><button class="cart-drawer-close" type="button" data-close-dialog aria-label="Close cart">×</button></div>
+    <div class="ui-modal__body">
+      {% if cart_preview %}
+        <div class="cart-drawer-items">{% for item in cart_preview %}<div class="cart-drawer-item"><a href="{{ url_for('product_detail', slug=item.slug) }}">{{ item.name }}</a><span>{{ item.quantity }} × {{ item.price|inr if item.price is not none else "Quote" }}</span></div>{% endfor %}</div>
+        <div class="cart-drawer-subtotal"><span>Subtotal</span><strong>{{ cart_preview_total|inr }}</strong></div>
+      {% else %}<p>Your cart is empty. Add a direct-purchase product to get started.</p>{% endif %}
+    </div>
+    <div class="ui-modal__footer"><a class="button button-light" href="{{ url_for('cart') }}">View cart</a>{% if cart_count %}<a class="button button-dark" href="{{ url_for('checkout') }}">Checkout <span>↗</span></a>{% endif %}</div>
+  </dialog>
+  <main id="main-content">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}<div class="flash-stack" aria-live="polite">{% for category, message in messages %}<div class="flash flash-{{ category }}" role="{% if category == 'error' %}alert{% else %}status{% endif %}">{{ message }}</div>{% endfor %}</div>{% endif %}
+    {% endwith %}
+    {% block content %}{% endblock %}
+  </main>
+  {% if not admin_workspace %}<footer class="site-footer" id="contact">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand brand-light" href="{{ url_for('home') }}"><img class="brand-logo" src="{{ url_for('static', filename='assets/technomax-logo.png', v=asset_version) }}" alt=""><span class="brand-word">{{ company.name }}<small>DENTAL · MEDICAL · POWER</small></span></a><p>Established in {{ company.established }}.<br>Based in {{ company.location }}.</p></div>
+      <div class="footer-col"><span class="footer-label">Products &amp; support</span><a href="{{ url_for('catalog') }}">Product catalogue</a><a href="{{ url_for('request_quote') }}">Request a quotation</a><a href="{{ url_for('services') }}">Services &amp; support</a><a href="{{ url_for('service_page', service_type='repair') }}">Equipment repair</a></div>
+      <div class="footer-col"><span class="footer-label">Company</span><a href="{{ url_for('about') }}">Company profile</a><a href="{{ url_for('quality') }}">Quality</a><a href="{{ url_for('infrastructure') }}">Infrastructure</a><a href="{{ url_for('clientele') }}">Clientele</a><a href="{{ url_for('gallery') }}">Product gallery</a><a href="{{ url_for('resources') }}">Resources</a></div>
+      <div class="footer-col"><span class="footer-label">Get in touch</span><a href="{{ url_for('contact') }}">Contact the team <span>↗</span></a><a href="tel:{{ public_settings.get('contact_phone', company.phone)|replace(' ', '') }}">{{ public_settings.get('contact_phone', company.phone) }}</a>{% if public_settings.get('contact_email') %}<a href="mailto:{{ public_settings.get('contact_email') }}">{{ public_settings.get('contact_email') }}</a>{% endif %}<span>{{ public_settings.get('contact_address', company.address) }}</span></div>
+      <div class="footer-note"><span class="footer-label">Technomax Corporation</span><p>Product enquiries, RVG sensor repair, installation, training, and on-site support requests.</p><a href="{{ url_for('contact') }}" class="footer-link">Contact the Pune team <span>↗</span></a></div>
+    </div>
+    <div class="footer-bottom"><span>© {{ company.name }} · {{ company.address }}</span><a href="{{ url_for('admin_login') }}">Admin access</a><span>GSTIN {{ company.gst_number }}</span></div>
+  </footer>{% endif %}
+</body>
+</html>

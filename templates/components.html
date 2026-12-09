@@ -1,0 +1,60 @@
+{% macro ui_button(label, href=none, variant="primary", icon="↗", size="md", type="button", class_name="") -%}
+  {% if href %}
+  <a class="ui-button ui-button--{{ variant }} ui-button--{{ size }} {{ class_name }}" href="{{ href }}"{% if type == "external" %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ label }}{% if icon %}<span class="ui-button__icon" aria-hidden="true">{{ icon }}</span>{% endif %}</a>
+  {% else %}
+  <button class="ui-button ui-button--{{ variant }} ui-button--{{ size }} {{ class_name }}" type="{{ type }}">{{ label }}{% if icon %}<span class="ui-button__icon" aria-hidden="true">{{ icon }}</span>{% endif %}</button>
+  {% endif %}
+{%- endmacro %}
+
+{% macro product_card(product, dark=false, show_summary=false) -%}
+  <article class="product-card product-card--catalog{% if dark %} product-card-dark{% else %} product-card-light{% endif %}" id="{{ product.slug }}">
+    <a class="product-card__media-link" href="{{ url_for('product_detail', slug=product.slug) }}" aria-label="View {{ product.name }} details">
+    <span class="product-image">
+      <img src="{{ product.image }}" alt="{{ product.image_alt }}" loading="lazy" decoding="async">
+      <span class="product-arrow" aria-hidden="true">↗</span>
+      <span class="ui-badge {% if product.purchase %}ui-badge--available{% else %}ui-badge--quote{% endif %} product-card__badge">{% if product.purchase %}Direct purchase{% else %}Request a quote{% endif %}</span>
+    </span>
+    </a>
+    <div class="product-card__body">
+      <span class="product-meta">{{ product.category }}</span>
+      <a class="product-name" href="{{ url_for('product_detail', slug=product.slug) }}">{{ product.name }}</a>
+      <span class="product-card__identity">{% if product.brand %}{{ product.brand }}{% endif %}{% if product.model_number %}{% if product.brand %} · {% endif %}{{ product.model_number }}{% endif %}</span>
+      {% if show_summary %}<span class="product-summary">{{ product.summary }}</span>{% endif %}
+      <div class="product-card__price-row"><span class="product-price">{% if product.price is not none %}{% if product.quote and not product.purchase %}Source listed · {% elif not store_live %}Source listed · {% endif %}{{ product.price|inr }}{% else %}Request a quote{% endif %}</span>{{ status_badge(product.availability_label) }}</div>
+    </div>
+    <div class="product-card__actions">
+      <a class="product-action-link" href="{{ url_for('product_detail', slug=product.slug) }}">View details <span aria-hidden="true">↗</span></a>
+      {% if product.quote %}<a class="product-action-link" href="{{ url_for('request_quote', product=product.slug) }}">Get quote <span aria-hidden="true">↗</span></a><form method="post" action="{{ url_for('add_to_quote_cart', slug=product.slug) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button class="product-add-button product-quote-button" type="submit">Add to quote list <span aria-hidden="true">+</span></button></form>{% endif %}
+      {% if product.purchase and product.availability != "out_of_stock" and product.price is not none %}
+      <form method="post" action="{{ url_for('add_to_cart', slug=product.slug) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button class="product-add-button" type="submit" aria-label="Add {{ product.name }} to cart">Add to cart <span aria-hidden="true">+</span></button></form>
+      {% endif %}
+    </div>
+  </article>
+{%- endmacro %}
+
+{% macro status_badge(status) -%}
+  {% set status_key = status|lower|replace(" ", "-") %}
+  <span class="ui-badge ui-badge--status ui-badge--{{ status_key }}">{{ status }}</span>
+{%- endmacro %}
+
+{% macro breadcrumb(items) -%}
+  <nav class="ui-breadcrumbs" aria-label="Breadcrumb">
+    <ol>{% for label, href in items %}<li>{% if not loop.last and href %}<a href="{{ href }}">{{ label }}</a>{% else %}<span{% if loop.last %} aria-current="page"{% endif %}>{{ label }}</span>{% endif %}{% if not loop.last %}<span class="ui-breadcrumbs__separator" aria-hidden="true">/</span>{% endif %}</li>{% endfor %}</ol>
+  </nav>
+{%- endmacro %}
+
+{% macro catalog_filter_form(categories, brands, product_types, availability_options, unbranded_count, filters, caller_id="filter") -%}
+  <form class="catalog-filter-form" method="get" action="{{ url_for('catalog') }}">
+    <label class="catalog-filter-search">Search products<input type="search" name="q" value="{{ filters.q }}" placeholder="Name, model, or SKU"></label>
+    <label>Category<select name="category"><option value="">All categories</option>{% for category in categories %}<option value="{{ category.slug }}" {% if filters.category == category.slug %}selected{% endif %}>{{ category.name }}</option>{% endfor %}</select></label>
+    <label>Brand<select name="brand"><option value="">All brands</option>{% if unbranded_count %}<option value="unbranded" {% if filters.brand == "unbranded" %}selected{% endif %}>Brand not specified</option>{% endif %}{% for brand in brands %}<option value="{{ brand.brand }}" {% if filters.brand == brand.brand %}selected{% endif %}>{{ brand.brand }}</option>{% endfor %}</select></label>
+    <label>Availability<select name="availability"><option value="">Any availability</option>{% for key, label in availability_options.items() %}<option value="{{ key }}" {% if filters.availability == key %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+    <label>Product type<select name="product_type"><option value="">All product types</option>{% for item in product_types %}<option value="{{ item.product_type }}" {% if filters.product_type == item.product_type %}selected{% endif %}>{{ item.product_type }}</option>{% endfor %}</select></label>
+    <label>Purchase option<select name="purchase_mode"><option value="">All options</option><option value="direct" {% if filters.purchase_mode == "direct" %}selected{% endif %}>Direct purchase</option><option value="quote" {% if filters.purchase_mode == "quote" %}selected{% endif %}>Request quote</option><option value="both" {% if filters.purchase_mode == "both" %}selected{% endif %}>Both available</option></select></label>
+    <div class="catalog-price-filter"><span>Price range <small>(source-listed INR)</small></span><div><label class="visually-hidden" for="min-price-{{ caller_id }}">Minimum price</label><input id="min-price-{{ caller_id }}" type="number" min="0" name="min_price" value="{{ filters.min_price }}" placeholder="Min"><span aria-hidden="true">–</span><label class="visually-hidden" for="max-price-{{ caller_id }}">Maximum price</label><input id="max-price-{{ caller_id }}" type="number" min="0" name="max_price" value="{{ filters.max_price }}" placeholder="Max"></div></div>
+    <input type="hidden" name="sort" value="{{ filters.sort }}">
+    <input type="hidden" name="view" value="{{ filters.view }}">
+    <button class="button button-dark" type="submit">Apply filters <span aria-hidden="true">↗</span></button>
+    <a class="catalog-clear" href="{{ url_for('catalog') }}">Clear all filters</a>
+  </form>
+{%- endmacro %}
