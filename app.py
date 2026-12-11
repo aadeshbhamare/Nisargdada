@@ -193,7 +193,7 @@ def get_db():
 
 
 @app.teardown_appcontext
-def close_db(_error=None):
+def close_db(*_):
     db = g.pop("db", None)
     if db is not None:
         db.close()
@@ -3693,7 +3693,7 @@ def admin_quote_export():
     auth_redirect = admin_required()
     if auth_redirect:
         return auth_redirect
-    search, status, where_sql, params = admin_quote_search_clause()
+    _, _, where_sql, params = admin_quote_search_clause()
     rows = get_db().execute(
         "SELECT q.* FROM quotes q" + where_sql + " ORDER BY q.id DESC",
         params,

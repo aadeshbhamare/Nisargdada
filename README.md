@@ -131,7 +131,7 @@ Configure a stable, secret `FLASK_SECRET_KEY` and a strong `ADMIN_PASSWORD` for 
 
 The complete project is available at https://github.com/aadeshbhamare/Nisargdada.
 
-To run it locally, then share it using VS Code's **Ports** panel:
+Run the app locally:
 
 ```powershell
 $env:HOST = "0.0.0.0"
@@ -140,4 +140,4 @@ $env:FLASK_DEBUG = "0"
 python app.py
 ```
 
-In VS Code, open **Ports**, forward port `5000`, and set its visibility to **Public** if you want other people to reach it. Share the forwarded address shown there. The link only works while this computer, VS Code's forwarding tunnel, and the Flask process stay running; it is a preview, not an always-on production host. Never expose a development admin password or production data on a public forwarded port.
+In VS Code, open the **Ports** panel, forward port `5000`, then choose **Port Visibility → Public** to share it. Copy the forwarded address shown in the panel. The preview is available only while this computer, VS Code's port-forwarding tunnel, and the Flask process remain running. It is not a permanent production deployment. Do not expose confidential data or production credentials through a public forwarded port.
